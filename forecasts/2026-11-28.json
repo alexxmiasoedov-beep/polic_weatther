@@ -152,6 +152,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "austin": {
+   "bucket": "74-75°F",
+   "prob_pct": 97.9,
+   "last": 97.9,
+   "bid": 96.6,
+   "ask": 99.0,
+   "consensus": null,
+   "fact": "KAUS 21 UTC 23.3°C=73.9°F (rounds to 74), slowing rise 72.0→73.0→73.9; 5-min 23°C steady",
+   "kalshi": "75-76 @97 (офсет, согласен)",
+   "cut": "00:25 Минск",
+   "bet": null,
+   "note": "лидер PM = станция = NWS 74; 76 потребует 24.4°C — 76-77 @5",
+   "ts_utc": "2026-11-28T21:26:11Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
