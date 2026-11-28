@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "64-65°F",
+   "prob_pct": 43.0,
+   "last": 43.0,
+   "bid": 40.0,
+   "ask": 49.0,
+   "consensus": 64.6,
+   "fact": "KSFO 19–20 UTC 15.6°C=60.1°F at 12:00 local; 5-min 16°C 19:25–19:45",
+   "kalshi": "64-65 @53, ≤63 @32",
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM по last (спор с 62-63 @40, bid 40 vs 31); NWS 64,6 и Kalshi за 64-65; вчера с 57.9 в полдень дошло до 64",
+   "ts_utc": "2026-11-28T20:06:12Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
