@@ -87,3 +87,11 @@
 {"ts_utc": "2026-11-29T01:03:55Z", "station": "VHHH", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 21, "dewp_c": 8, "speci": false, "raw": "METAR VHHH 290100Z 04005KT 350V090 CAVOK 21/08 Q1026 NOSIG"}
 {"ts_utc": "2026-11-29T01:03:55Z", "station": "WSSS", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 290100Z VRB02KT 9999 -RA FEW014 FEW020TCU BKN170 27/25 Q1014 NOSIG"}
 {"ts_utc": "2026-11-29T01:03:55Z", "station": "MMMX", "obs_utc": "2026-11-29T01:02:00Z", "temp_c": 12, "dewp_c": 7, "speci": true, "raw": "SPECI MMMX 290102Z 14010G20KT 9SM -RA SCT015 BKN080 12/07 A3030 NOSIG RMK 8/470 HZY INTMT RA CI RAB01"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "FACT", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 19, "dewp_c": 15, "speci": false, "raw": "METAR FACT 290100Z 02008KT 9999 BKN020 19/15 Q1019 NOSIG"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "LEMD", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 7, "dewp_c": 5, "speci": false, "raw": "METAR LEMD 290100Z VRB02KT 8000 OVC008 07/05 Q1025 NOSIG"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "NZWN", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 19, "dewp_c": 9, "speci": false, "raw": "METAR NZWN 290100Z AUTO 35027G37KT 9999 SCT028/// 19/09 Q1019"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "RJTT", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 12, "dewp_c": 0, "speci": false, "raw": "METAR RJTT 290100Z 33017KT 9999 FEW030 BKN100 12/00 Q1012 NOSIG"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "RKPK", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 6, "dewp_c": -7, "speci": false, "raw": "METAR RKPK 290100Z 33006KT CAVOK 06/M07 Q1028"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "RKSI", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 4, "dewp_c": -9, "speci": false, "raw": "METAR RKSI 290100Z 01005KT CAVOK 04/M09 Q1029 NOSIG"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "RPLL", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": 30, "dewp_c": 23, "speci": false, "raw": "METAR RPLL 290100Z 08006KT 050V140 9000 FEW025 30/23 Q1018 NOSIG RMK A3006"}
+{"ts_utc": "2026-11-29T01:06:06Z", "station": "UUWW", "obs_utc": "2026-11-29T01:00:00Z", "temp_c": -4, "dewp_c": -6, "speci": false, "raw": "METAR UUWW 290100Z 28002MPS 9999 OVC043 M04/M06 Q1039 R24/420542 NOSIG"}

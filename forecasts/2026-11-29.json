@@ -1,0 +1,55 @@
+{
+ "picks": {
+  "singapore": {
+   "bucket": "30°C",
+   "prob_pct": 42.0,
+   "last": 42.0,
+   "bid": 40.0,
+   "ask": 46.0,
+   "consensus": 29.8,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM = консенсус; 29°C 34, 31°C 19; два дня подряд факт был на градус теплее рынка",
+   "ts_utc": "2026-11-29T01:06:08Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "tel-aviv": {
+   "bucket": "23°C",
+   "prob_pct": 60.0,
+   "last": 60.0,
+   "bid": 57.0,
+   "ask": 61.0,
+   "consensus": 22.45,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM; консенсус 22,45 на границе 22/23 — один сигнал, отклонения нет",
+   "ts_utc": "2026-11-29T01:06:08Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "kuala-lumpur": {
+   "bucket": "31°C",
+   "prob_pct": 31.0,
+   "last": 31.0,
+   "bid": 32.0,
+   "ask": 39.0,
+   "consensus": 31.1,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM = консенсус 31,1; спор с 32°C (29)",
+   "ts_utc": "2026-11-29T01:06:08Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  }
+ }
+}
