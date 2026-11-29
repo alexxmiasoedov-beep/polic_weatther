@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "66-67°F",
+   "prob_pct": 82.0,
+   "last": 82.0,
+   "bid": 83.0,
+   "ask": 85.0,
+   "consensus": 64.8,
+   "fact": "KSFO 20 UTC 19.4°C=66.9°F at 12:00 local, rising fast (63.0→64.9→66.9); 5-min 18.3 at 19:37",
+   "kalshi": null,
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM; станция уже в корзине и греется — риск 68-69 (12), но правило вверх отключено; NWS 66",
+   "ts_utc": "2026-11-29T20:06:19Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
