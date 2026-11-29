@@ -152,6 +152,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "austin": {
+   "bucket": "64-65°F",
+   "prob_pct": 99.0,
+   "last": 99.0,
+   "bid": 99.0,
+   "ask": 99.7,
+   "consensus": 65.0,
+   "fact": "KAUS day max 18.3°C=64.9°F at 20Z (14:00 local), 21Z 17.2°C=63.0 cooling; 5-min 17.2 (−1.1°C from max)",
+   "kalshi": "64-65 @98",
+   "cut": "00:25 Минск",
+   "bet": null,
+   "note": "лидер PM = станция = Kalshi; 66-67 (10) — стакан 0.3/0.9, остаток last; рынок решён; в 19:35–20:03 рынок ошибочно ставил 66-67 @63 по 5-мин 18°C — часовой 64.9 вернул",
+   "ts_utc": "2026-11-29T21:26:12Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
