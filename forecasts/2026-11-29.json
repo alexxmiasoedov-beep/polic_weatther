@@ -135,6 +135,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "atlanta": {
+   "bucket": "56-57°F",
+   "prob_pct": 28.8,
+   "last": 28.8,
+   "bid": 2.0,
+   "ask": 29.9,
+   "consensus": 63.0,
+   "fact": "KATL day max 13.9°C=57.0°F (18:26 & 18:52Z hourly), then 13.3°C=55.9°F flat 19:24–20:15Z in RA/BR, OVC007, T/Td 13/12",
+   "kalshi": null,
+   "cut": "23:25 Минск",
+   "bet": null,
+   "note": "ОТКЛОНЕНИЕ от лидера PM 60-61 (last 69, bid 26 — стакан пустой; 58-59 @40): два сигнала — максимум станции 57.0 с запасом 1.7°C до 60 (≥1°C, фейд разрешён) и остывание в дожде при насыщенном воздухе; NWS 63 бюст",
+   "ts_utc": "2026-11-29T20:26:09Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
