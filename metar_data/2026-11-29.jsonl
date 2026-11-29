@@ -1312,3 +1312,10 @@
 {"ts_utc": "2026-11-29T20:06:15Z", "station": "UUWW", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": -4, "dewp_c": -8, "speci": false, "raw": "METAR UUWW 292000Z 25003MPS 9999 BKN020 M04/M08 Q1039 R24/420540 NOSIG"}
 {"ts_utc": "2026-11-29T20:06:15Z", "station": "ZBAA", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": -4, "dewp_c": -6, "speci": false, "raw": "METAR ZBAA 292000Z 35002MPS CAVOK M04/M06 Q1014 NOSIG"}
 {"ts_utc": "2026-11-29T20:06:15Z", "station": "ZSPD", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 11, "dewp_c": 7, "speci": false, "raw": "METAR ZSPD 292000Z 19005MPS CAVOK 11/07 Q1022 NOSIG"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "CYYZ", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 8, "dewp_c": 6, "speci": false, "raw": "METAR CYYZ 292000Z 13004KT 6SM -RA BR OVC052 08/06 A2981 RMK SC8 SLP102"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "KBKF", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 10.6, "dewp_c": -9.7, "speci": false, "raw": "METAR KBKF 291958Z 16013KT 10SM BKN200 11/M10 A2996 RMK AO2A SLP137 T01061097"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "RCSS", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 16, "dewp_c": 11, "speci": false, "raw": "METAR RCSS 292000Z 10005KT 9999 FEW020 SCT120 16/11 Q1023 NOSIG RMK A3022"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "RPLL", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR RPLL 292000Z 09004KT 070V130 9000 -RA SCT023 OVC090 26/25 Q1015 NOSIG RMK A2997"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "WMKK", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 292000Z 00000KT 8000 FEW010 FEW017CB 26/25 Q1010 NOSIG"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "ZHHH", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZHHH 292000Z 09003MPS 7000 NSC 11/11 Q1018 NOSIG"}
+{"ts_utc": "2026-11-29T20:12:47Z", "station": "ZUCK", "obs_utc": "2026-11-29T20:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZUCK 292000Z 01001MPS 4000 BR NSC 11/11 Q1019 NOSIG"}
