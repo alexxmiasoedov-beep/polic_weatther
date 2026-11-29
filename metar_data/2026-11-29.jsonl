@@ -548,3 +548,6 @@
 {"ts_utc": "2026-11-29T08:15:31Z", "station": "RCSS", "obs_utc": "2026-11-29T08:00:00Z", "temp_c": 20, "dewp_c": 10, "speci": false, "raw": "METAR RCSS 290800Z 10017KT 9999 FEW025 BKN150 20/10 Q1026 WS R10 NOSIG RMK A3030"}
 {"ts_utc": "2026-11-29T08:15:31Z", "station": "RPLL", "obs_utc": "2026-11-29T08:00:00Z", "temp_c": 32, "dewp_c": 22, "speci": false, "raw": "METAR RPLL 290800Z 11007KT 070V150 9999 FEW025 32/22 Q1015 NOSIG RMK A2997"}
 {"ts_utc": "2026-11-29T08:15:31Z", "station": "WMKK", "obs_utc": "2026-11-29T08:00:00Z", "temp_c": 32, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 290800Z VRB03KT 9000 VCSH FEW017CB 32/26 Q1009 NOSIG"}
+{"ts_utc": "2026-11-29T08:24:40Z", "station": "EDDM", "obs_utc": "2026-11-29T08:20:00Z", "temp_c": -3, "dewp_c": -4, "speci": false, "raw": "METAR EDDM 290820Z AUTO 09006KT 7000 OVC004 M03/M04 Q1028 NOSIG"}
+{"ts_utc": "2026-11-29T08:24:40Z", "station": "EFHK", "obs_utc": "2026-11-29T08:20:00Z", "temp_c": 0, "dewp_c": -1, "speci": false, "raw": "METAR EFHK 290820Z 22004KT 9999 FEW026 BKN038 M00/M01 Q1036 NOSIG"}
+{"ts_utc": "2026-11-29T08:24:40Z", "station": "LLBG", "obs_utc": "2026-11-29T08:20:00Z", "temp_c": 22, "dewp_c": 14, "speci": false, "raw": "METAR LLBG 290820Z 21012KT 7000 FEW025 SCT035 22/14 Q1012 NOSIG"}
