@@ -50,6 +50,23 @@
    "winner": "32°C",
    "hit": false,
    "pnl_pick": -1.0
+  },
+  "miami": {
+   "bucket": "80-81°F",
+   "prob_pct": 77.0,
+   "last": 77.0,
+   "bid": 65.0,
+   "ask": 75.0,
+   "consensus": 81.0,
+   "fact": "KMIA 16–17 UTC 26.1°C=79.0°F flat; 5-min 26°C; needs 26.7°C for 80",
+   "kalshi": "81-82 @70, 79-80 @29 (офсет)",
+   "cut": "20:07 Минск",
+   "bet": null,
+   "note": "лидер PM = NWS 81; риск 78-79 (8, bid 15) если 79.0 останется максимумом — но до пика ещё 2–3 ч",
+   "ts_utc": "2026-11-29T17:05:48Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
