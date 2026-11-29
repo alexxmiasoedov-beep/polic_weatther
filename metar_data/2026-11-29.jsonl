@@ -40,3 +40,11 @@
 {"ts_utc": "2026-11-29T00:09:04Z", "station": "ZSPD", "obs_utc": "2026-11-29T00:00:00Z", "temp_c": 8, "dewp_c": 5, "speci": false, "raw": "METAR ZSPD 290000Z VRB01MPS CAVOK 08/05 Q1031 NOSIG"}
 {"ts_utc": "2026-11-29T00:09:04Z", "station": "ZUCK", "obs_utc": "2026-11-29T00:00:00Z", "temp_c": 10, "dewp_c": 9, "speci": false, "raw": "METAR ZUCK 290000Z 35002MPS 5000 BR NSC 10/09 Q1023 NOSIG"}
 {"ts_utc": "2026-11-29T00:18:13Z", "station": "MMMX", "obs_utc": "2026-11-29T00:16:00Z", "temp_c": 12, "dewp_c": 8, "speci": true, "raw": "SPECI MMMX 290016Z 11008KT 7SM SCT015 OVC080 12/08 A3027 NOSIG RMK 8/77/ HZY LWR STFRA OCNL DROPS RAE16"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "EDDM", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": -2, "dewp_c": -4, "speci": false, "raw": "METAR EDDM 290020Z AUTO 10012KT 060V120 9999 OVC008 M02/M04 Q1028 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "EFHK", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": 0, "dewp_c": -2, "speci": false, "raw": "METAR EFHK 290020Z 23005KT 9999 BKN028 M00/M02 Q1037 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "EGLC", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": 12, "dewp_c": 10, "speci": false, "raw": "METAR EGLC 290020Z AUTO 16005KT 140V200 9999 -RA BKN010/// OVC022/// //////TCU 12/10 Q1016"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "LIMC", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": -1, "dewp_c": -1, "speci": false, "raw": "METAR LIMC 290020Z 02003KT 9999 BCFG NSC M01/M01 Q1028 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "LLBG", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": 20, "dewp_c": 17, "speci": false, "raw": "METAR LLBG 290020Z VRB03KT 9999 SCT020 20/17 Q1011 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "LTAC", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": 1, "dewp_c": -1, "speci": false, "raw": "METAR LTAC 290020Z 00000KT 7000 NSC 01/M01 Q1016 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "LTFM", "obs_utc": "2026-11-29T00:20:00Z", "temp_c": 10, "dewp_c": 9, "speci": false, "raw": "METAR LTFM 290020Z 04031KT 3600 0900E R35R/P1500N R17L/P1500N R34L/P1500N R36/P1500N RA BR BKN003 BKN020 10/09 Q1019 NOSIG"}
+{"ts_utc": "2026-11-29T00:27:22Z", "station": "EHAM", "obs_utc": "2026-11-29T00:25:00Z", "temp_c": 2, "dewp_c": -2, "speci": false, "raw": "METAR EHAM 290025Z 16014KT 130V200 9999 FEW018 BKN044 02/M02 Q1022 NOSIG"}
