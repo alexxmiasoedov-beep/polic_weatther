@@ -64,9 +64,9 @@
    "bet": null,
    "note": "лидер PM; NWS 74 теплее; 74-75 (33) — при споре холодная сторона = лидер; вчера аналогичный профиль (73.0 в 12:00) кончился 72-73",
    "ts_utc": "2026-11-28T17:06:13Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "72-73°F",
+   "hit": true,
+   "pnl_pick": 0.333
   },
   "houston": {
    "bucket": "76-77°F",
@@ -81,9 +81,9 @@
    "bet": null,
    "note": "лидер PM = NWS 76; 78-79 (18) при продолжении прогрева",
    "ts_utc": "2026-11-28T19:06:18Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "76-77°F",
+   "hit": true,
+   "pnl_pick": 0.087
   },
   "dallas": {
    "bucket": "70-71°F",
@@ -98,9 +98,9 @@
    "bet": null,
    "note": "лидер PM; NWS 73 → 72-73 (36) — один сигнал, факта нет, отклонения нет; холодная сторона",
    "ts_utc": "2026-11-28T19:06:20Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "70-71°F",
+   "hit": true,
+   "pnl_pick": 0.587
   },
   "los-angeles": {
    "bucket": "72-73°F",
@@ -115,9 +115,9 @@
    "bet": null,
    "note": "лидер PM; NWS 76 и 74-75 (43) теплее — один сигнал без факта; холодная сторона = лидер",
    "ts_utc": "2026-11-28T19:06:18Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "74-75°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "san-francisco": {
    "bucket": "64-65°F",
@@ -132,9 +132,9 @@
    "bet": null,
    "note": "лидер PM по last (спор с 62-63 @40, bid 40 vs 31); NWS 64,6 и Kalshi за 64-65; вчера с 57.9 в полдень дошло до 64",
    "ts_utc": "2026-11-28T20:06:12Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "62-63°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "atlanta": {
    "bucket": "62-63°F",
@@ -149,9 +149,9 @@
    "bet": null,
    "note": "лидер PM = станция = Kalshi; рынок фактически решён",
    "ts_utc": "2026-11-28T20:25:50Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "62-63°F",
+   "hit": true,
+   "pnl_pick": 0.02
   },
   "austin": {
    "bucket": "74-75°F",
@@ -166,9 +166,9 @@
    "bet": null,
    "note": "лидер PM = станция = NWS 74; 76 потребует 24.4°C — 76-77 @5",
    "ts_utc": "2026-11-28T21:26:11Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "74-75°F",
+   "hit": true,
+   "pnl_pick": 0.021
   }
  },
  "top10": {
@@ -178,9 +178,9 @@
    "ask": 69.0,
    "ts_utc": "2026-11-28T05:00:08Z",
    "hte": 18.0,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "1°C",
+   "hit": true,
+   "pnl": 0.449
   },
   "busan": {
    "strategy": "lead:40-60@12",
@@ -196,6 +196,11 @@
    "winner": "23°C",
    "hit": false,
    "pnl": -1.0
+  },
+  "atlanta": {
+   "strategy": "down@30",
+   "skip": true,
+   "winner": "62-63°F"
   }
  }
 }
