@@ -441,3 +441,6 @@
 {"ts_utc": "2026-11-30T06:12:09Z", "station": "ZHHH", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 24, "dewp_c": 9, "speci": false, "raw": "METAR ZHHH 300600Z 20005MPS CAVOK 24/09 Q1017 NOSIG"}
 {"ts_utc": "2026-11-30T06:12:09Z", "station": "ZSPD", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 21, "dewp_c": 8, "speci": false, "raw": "METAR ZSPD 300600Z 18005MPS CAVOK 21/08 Q1020 NOSIG"}
 {"ts_utc": "2026-11-30T06:12:09Z", "station": "ZUCK", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 19, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 300600Z 13002MPS 060V220 4000 HZ FEW026 19/13 Q1018 NOSIG"}
+{"ts_utc": "2026-11-30T06:21:18Z", "station": "KLAX", "obs_utc": "2026-11-30T06:15:00Z", "temp_c": 19.4, "dewp_c": 15, "speci": true, "raw": "SPECI KLAX 300615Z 33005KT 10SM FEW020 BKN030 BKN050 19/15 A2998 RMK AO2 T01940150 $"}
+{"ts_utc": "2026-11-30T06:21:18Z", "station": "KSFO", "obs_utc": "2026-11-30T06:15:00Z", "temp_c": 16.7, "dewp_c": 13.3, "speci": true, "raw": "SPECI KSFO 300615Z 25010G20KT 10SM FEW011 BKN025 OVC040 17/13 A2983 RMK AO2 T01670133 $"}
+{"ts_utc": "2026-11-30T06:21:18Z", "station": "LLBG", "obs_utc": "2026-11-30T06:20:00Z", "temp_c": 18, "dewp_c": 13, "speci": false, "raw": "METAR LLBG 300620Z VRB01KT CAVOK 18/13 Q1012 NOSIG"}
