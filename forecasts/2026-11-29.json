@@ -64,9 +64,9 @@
    "bet": null,
    "note": "лидер PM = NWS 81; риск 78-79 (8, bid 15) если 79.0 останется максимумом — но до пика ещё 2–3 ч",
    "ts_utc": "2026-11-29T17:05:48Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "80-81°F",
+   "hit": true,
+   "pnl_pick": 0.299
   },
   "houston": {
    "bucket": "70-71°F",
@@ -81,9 +81,9 @@
    "bet": null,
    "note": "лидер PM = ночной максимум; рынок решён",
    "ts_utc": "2026-11-29T19:06:41Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "70-71°F",
+   "hit": true,
+   "pnl_pick": 0.004
   },
   "dallas": {
    "bucket": "64-65°F",
@@ -98,9 +98,9 @@
    "bet": null,
    "note": "лидер PM = ночной максимум; дневной прогрев (NWS 60) ниже; рынок решён",
    "ts_utc": "2026-11-29T19:06:43Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "64-65°F",
+   "hit": true,
+   "pnl_pick": 0.011
   },
   "los-angeles": {
    "bucket": "72-73°F",
@@ -115,9 +115,9 @@
    "bet": null,
    "note": "лидер PM (перевернулся с 70-71 в 19:06); NWS 72,8 и Kalshi за 72-73; 70-71 (36) второй",
    "ts_utc": "2026-11-29T19:06:41Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "70-71°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "san-francisco": {
    "bucket": "66-67°F",
@@ -132,9 +132,9 @@
    "bet": null,
    "note": "лидер PM; станция уже в корзине и греется — риск 68-69 (12), но правило вверх отключено; NWS 66",
    "ts_utc": "2026-11-29T20:06:19Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "66-67°F",
+   "hit": true,
+   "pnl_pick": 0.22
   },
   "atlanta": {
    "bucket": "56-57°F",
@@ -149,9 +149,9 @@
    "bet": null,
    "note": "ОТКЛОНЕНИЕ от лидера PM 60-61 (last 69, bid 26 — стакан пустой; 58-59 @40): два сигнала — максимум станции 57.0 с запасом 1.7°C до 60 (≥1°C, фейд разрешён) и остывание в дожде при насыщенном воздухе; NWS 63 бюст",
    "ts_utc": "2026-11-29T20:26:09Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "60-61°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "austin": {
    "bucket": "64-65°F",
@@ -166,9 +166,9 @@
    "bet": null,
    "note": "лидер PM = станция = Kalshi; 66-67 (10) — стакан 0.3/0.9, остаток last; рынок решён; в 19:35–20:03 рынок ошибочно ставил 66-67 @63 по 5-мин 18°C — часовой 64.9 вернул",
    "ts_utc": "2026-11-29T21:26:12Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "64-65°F",
+   "hit": true,
+   "pnl_pick": 0.01
   }
  },
  "top10": {
@@ -178,9 +178,9 @@
    "ask": 14.0,
    "ts_utc": "2026-11-28T22:55:51Z",
    "hte": 30.1,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "60-61°F",
+   "hit": false,
+   "pnl": -1.0
   },
   "munich": {
    "strategy": "lead:50-70@18",
@@ -188,9 +188,9 @@
    "ask": 53.0,
    "ts_utc": "2026-11-29T05:03:15Z",
    "hte": 17.9,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "-2°C",
+   "hit": false,
+   "pnl": -1.0
   },
   "busan": {
    "strategy": "lead:40-60@12",
