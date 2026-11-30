@@ -21420,3 +21420,13 @@
 {"ts_utc": "2026-11-30T15:50:22Z", "iteration": 8, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.9}
 {"ts_utc": "2026-11-30T15:51:22Z", "iteration": 9, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 3.4}
 {"ts_utc": "2026-11-30T15:52:22Z", "iteration": 10, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.9}
+{"ts_utc": "2026-11-30T15:52:30Z", "iteration": 1, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.6}
+{"ts_utc": "2026-11-30T15:53:30Z", "iteration": 2, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.8}
+{"ts_utc": "2026-11-30T15:54:31Z", "iteration": 3, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 3.1}
+{"ts_utc": "2026-11-30T15:55:31Z", "iteration": 4, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 3.1}
+{"ts_utc": "2026-11-30T15:56:30Z", "iteration": 5, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.9}
+{"ts_utc": "2026-11-30T15:57:35Z", "iteration": 6, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 7.3}
+{"ts_utc": "2026-11-30T15:58:30Z", "iteration": 7, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 2.5}
+{"ts_utc": "2026-11-30T15:59:31Z", "iteration": 8, "active": ["amsterdam", "buenos-aires", "london", "madrid", "milan", "munich", "paris", "sao-paulo", "warsaw"], "metar_stations": 9, "iter_seconds": 3.6}
+{"ts_utc": "2026-11-30T16:00:29Z", "iteration": 9, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.2}
+{"ts_utc": "2026-11-30T16:01:28Z", "iteration": 10, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.0}
