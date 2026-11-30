@@ -1477,3 +1477,6 @@
 {"ts_utc": "2026-11-30T22:14:01Z", "station": "ZHHH", "obs_utc": "2026-11-30T22:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR ZHHH 302200Z 07005MPS 8000 NSC 14/10 Q1020 NOSIG"}
 {"ts_utc": "2026-11-30T22:14:01Z", "station": "ZSPD", "obs_utc": "2026-11-30T22:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZSPD 302200Z 12002MPS 040V190 8000 R17L/P2000N R16R/0450D R17R/P2000N R16L/1500U PRFG NSC 11/11 Q1024 NOSIG"}
 {"ts_utc": "2026-11-30T22:14:01Z", "station": "ZUCK", "obs_utc": "2026-11-30T22:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZUCK 302200Z 36002MPS 340V040 4000 BR FEW050 11/11 Q1019 NOSIG"}
+{"ts_utc": "2026-11-30T22:23:24Z", "station": "KSEA", "obs_utc": "2026-11-30T22:17:00Z", "temp_c": 13.3, "dewp_c": 8.3, "speci": true, "raw": "SPECI KSEA 302217Z 18019G39KT 10SM BKN034 OVC045 13/08 A2931 RMK AO2 PK WND 20039/2209 T01330083 $"}
+{"ts_utc": "2026-11-30T22:23:24Z", "station": "EFHK", "obs_utc": "2026-11-30T22:20:00Z", "temp_c": 3, "dewp_c": 2, "speci": false, "raw": "METAR EFHK 302220Z 23007KT 9999 BKN020 03/02 Q1023 NOSIG"}
+{"ts_utc": "2026-11-30T22:23:24Z", "station": "ZSPD", "obs_utc": "2026-11-30T22:20:00Z", "temp_c": 10, "dewp_c": 10, "speci": true, "raw": "SPECI ZSPD 302220Z VRB01MPS 8000 R17L/P2000N R16R/0400N R17R/P2000N R16L/0375D PRFG NSC 10/10 Q1024 NOSIG"}
