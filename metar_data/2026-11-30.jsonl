@@ -1252,3 +1252,23 @@
 {"ts_utc": "2026-11-30T18:56:22Z", "station": "LLBG", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 20, "dewp_c": 12, "speci": false, "raw": "METAR LLBG 301850Z 17004KT 9999 FEW050 20/12 Q1010 NOSIG RMK BKN090"}
 {"ts_utc": "2026-11-30T18:56:22Z", "station": "LTAC", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 2, "dewp_c": -5, "speci": false, "raw": "METAR LTAC 301850Z 08012KT 050V130 9999 BKN025 02/M05 Q1021 NOSIG"}
 {"ts_utc": "2026-11-30T18:56:22Z", "station": "LTFM", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 5, "dewp_c": 0, "speci": false, "raw": "METAR LTFM 301850Z 03029KT 9999 BKN020 BKN028 05/00 Q1029 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "MMMX", "obs_utc": "2026-11-30T18:41:00Z", "temp_c": 20, "dewp_c": 5, "speci": false, "raw": "METAR MMMX 301841Z 00000KT 10SM SKC 20/05 A3032 NOSIG RMK HZY CU,CI"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "EHAM", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 7, "dewp_c": 6, "speci": false, "raw": "METAR EHAM 301855Z 19011KT 5000 BR SCT003 BKN004 OVC005 07/06 Q1025 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "EPWA", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": -6, "dewp_c": -9, "speci": false, "raw": "METAR EPWA 301900Z 15007KT CAVOK M06/M09 Q1036 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "FACT", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 18, "dewp_c": 13, "speci": false, "raw": "METAR FACT 301900Z 21014KT CAVOK 18/13 Q1015 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "KSFO", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 15, "dewp_c": 12.8, "speci": false, "raw": "METAR KSFO 301856Z 14008KT 10SM FEW005 SCT024 BKN039 15/13 A2989 RMK AO2 SLP121 T01500128"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "LEMD", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 6, "dewp_c": 6, "speci": false, "raw": "METAR LEMD 301900Z VRB01KT CAVOK 06/06 Q1027 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "LFPB", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 6, "dewp_c": 5, "speci": false, "raw": "METAR LFPB 301900Z AUTO 16009KT 7000 OVC005 06/05 Q1029 BECMG 3000 BR"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "NZWN", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 18, "dewp_c": 15, "speci": false, "raw": "METAR NZWN 301900Z AUTO 34016KT 9999 FEW015/// 18/15 Q0997"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "RKPK", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR RKPK 301900Z 23006KT CAVOK 14/10 Q1022"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "RKSI", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 9, "dewp_c": 9, "speci": false, "raw": "METAR RKSI 301900Z 29007KT 5000 BR FEW020 09/09 Q1023 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "RPLL", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 25, "dewp_c": 24, "speci": false, "raw": "METAR RPLL 301900Z 15004KT 120V220 9999 FEW025 BKN100 25/24 Q1015 NOSIG RMK A2997"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "SAEZ", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 35, "dewp_c": 13, "speci": false, "raw": "METAR SAEZ 301900Z 02007KT CAVOK 35/13 Q1010 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "SBGR", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 24, "dewp_c": 20, "speci": false, "raw": "METAR SBGR 301900Z 19011KT 9999 3000E -TSRA BKN020 FEW030CB OVC100 24/20 Q1017"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "UUWW", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": -7, "dewp_c": -9, "speci": false, "raw": "METAR UUWW 301900Z 26005MPS 9999 BKN010 M07/M09 Q1036 R24/410540 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "VHHH", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 22, "dewp_c": 17, "speci": false, "raw": "METAR VHHH 301900Z 09010KT 9999 FEW025 22/17 Q1021 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "WSSS", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 301900Z 33002KT 9999 FEW016 BKN150 26/25 Q1012 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "ZBAA", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 0, "dewp_c": -14, "speci": false, "raw": "METAR ZBAA 301900Z 34003MPS CAVOK 00/M14 Q1028 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "ZHHH", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 13, "dewp_c": 12, "speci": false, "raw": "METAR ZHHH 301900Z 03003MPS 8000 NSC 13/12 Q1020 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "ZSPD", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 12, "dewp_c": 12, "speci": false, "raw": "METAR ZSPD 301900Z 16001MPS CAVOK 12/12 Q1023 NOSIG"}
+{"ts_utc": "2026-11-30T19:05:32Z", "station": "ZUCK", "obs_utc": "2026-11-30T19:00:00Z", "temp_c": 13, "dewp_c": 12, "speci": false, "raw": "METAR ZUCK 301900Z 01001MPS 5000 BR NSC 13/12 Q1019 NOSIG"}
