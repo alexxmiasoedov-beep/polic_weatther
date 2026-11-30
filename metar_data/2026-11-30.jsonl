@@ -262,3 +262,8 @@
 {"ts_utc": "2026-11-30T03:36:23Z", "station": "ZBAA", "obs_utc": "2026-11-30T03:30:00Z", "temp_c": 9, "dewp_c": -5, "speci": false, "raw": "METAR ZBAA 300330Z 33003MPS 280V360 CAVOK 09/M05 Q1015 NOSIG"}
 {"ts_utc": "2026-11-30T03:36:23Z", "station": "ZSPD", "obs_utc": "2026-11-30T03:30:00Z", "temp_c": 20, "dewp_c": 7, "speci": false, "raw": "METAR ZSPD 300330Z 21007MPS CAVOK 20/07 Q1022 NOSIG"}
 {"ts_utc": "2026-11-30T03:36:23Z", "station": "CYYZ", "obs_utc": "2026-11-30T03:31:00Z", "temp_c": 7, "dewp_c": 6, "speci": true, "raw": "SPECI CYYZ 300331Z 10006KT 2 1/2SM -RA BR SCT006 OVC012 07/06 A2958 RMK SF3SC5 SLP022"}
+{"ts_utc": "2026-11-30T03:45:31Z", "station": "RCSS", "obs_utc": "2026-11-30T03:30:00Z", "temp_c": 26, "dewp_c": 13, "speci": false, "raw": "METAR RCSS 300330Z 13005KT 070V170 9999 FEW025 26/13 Q1023 NOSIG RMK A3022"}
+{"ts_utc": "2026-11-30T03:45:31Z", "station": "RJTT", "obs_utc": "2026-11-30T03:30:00Z", "temp_c": 12, "dewp_c": 4, "speci": false, "raw": "METAR RJTT 300330Z 14006KT 110V180 9999 FEW030 12/04 Q1023 BECMG FM0430 20012KT"}
+{"ts_utc": "2026-11-30T03:45:31Z", "station": "WMKK", "obs_utc": "2026-11-30T03:30:00Z", "temp_c": 26, "dewp_c": 24, "speci": false, "raw": "METAR WMKK 300330Z VRB03KT 8000 FEW010 26/24 Q1013 NOSIG"}
+{"ts_utc": "2026-11-30T03:45:31Z", "station": "KATL", "obs_utc": "2026-11-30T03:38:00Z", "temp_c": 14.4, "dewp_c": 12.8, "speci": true, "raw": "SPECI KATL 300338Z 26008KT 10SM FEW012 BKN041 OVC050 14/13 A2983 RMK AO2 RAE0254 P0000 T01440128 $"}
+{"ts_utc": "2026-11-30T03:45:31Z", "station": "KORD", "obs_utc": "2026-11-30T03:40:00Z", "temp_c": 2.2, "dewp_c": -3.3, "speci": true, "raw": "SPECI KORD 300340Z 35021G27KT 10SM OVC024 02/M03 A2984 RMK AO2 PK WND 35027/0338 T00221033 $"}
