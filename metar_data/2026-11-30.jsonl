@@ -585,3 +585,4 @@
 {"ts_utc": "2026-11-30T08:38:50Z", "station": "WSSS", "obs_utc": "2026-11-30T08:30:00Z", "temp_c": 28, "dewp_c": 24, "speci": false, "raw": "METAR WSSS 300830Z 18004KT 9999 FEW016 BKN270 28/24 Q1010 NOSIG"}
 {"ts_utc": "2026-11-30T08:38:50Z", "station": "ZBAA", "obs_utc": "2026-11-30T08:30:00Z", "temp_c": 14, "dewp_c": -15, "speci": false, "raw": "METAR ZBAA 300830Z 32008MPS CAVOK 14/M15 Q1017 NOSIG"}
 {"ts_utc": "2026-11-30T08:38:50Z", "station": "ZSPD", "obs_utc": "2026-11-30T08:30:00Z", "temp_c": 19, "dewp_c": 8, "speci": false, "raw": "METAR ZSPD 300830Z 20004MPS CAVOK 19/08 Q1021 NOSIG"}
+{"ts_utc": "2026-11-30T08:49:06Z", "station": "KLGA", "obs_utc": "2026-11-30T08:45:00Z", "temp_c": 12, "dewp_c": 9, "speci": true, "raw": "SPECI KLGA 300845Z 18011KT 10SM -RA FEW045 OVC060 12/09 A2973 RMK AO2 WSHFT 0828 P0008 $"}
