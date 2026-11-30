@@ -1015,3 +1015,8 @@
 {"ts_utc": "2026-11-30T15:15:44Z", "station": "FACT", "obs_utc": "2026-11-30T15:00:00Z", "temp_c": 21, "dewp_c": 12, "speci": false, "raw": "METAR FACT 301500Z 19022KT CAVOK 21/12 Q1015 NOSIG"}
 {"ts_utc": "2026-11-30T15:15:44Z", "station": "KBKF", "obs_utc": "2026-11-30T15:00:00Z", "temp_c": 0.1, "dewp_c": -8.6, "speci": false, "raw": "METAR KBKF 301458Z 14003KT 10SM FEW090 FEW150 SCT220 00/M09 A2981 RMK AO2A SLP092 T00011086 53006"}
 {"ts_utc": "2026-11-30T15:15:44Z", "station": "WMKK", "obs_utc": "2026-11-30T15:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 301500Z 00000KT 9000 FEW030 26/25 Q1012 NOSIG"}
+{"ts_utc": "2026-11-30T15:24:53Z", "station": "MMMX", "obs_utc": "2026-11-30T15:17:00Z", "temp_c": 13, "dewp_c": 5, "speci": true, "raw": "SPECI MMMX 301517Z 00000KT 15SM SKC 13/05 A3041 NOSIG"}
+{"ts_utc": "2026-11-30T15:24:53Z", "station": "KLAX", "obs_utc": "2026-11-30T15:19:00Z", "temp_c": 16.7, "dewp_c": 15.6, "speci": true, "raw": "SPECI KLAX 301519Z 09009KT 4SM BR SCT006 BKN014 OVC024 17/16 A2995 RMK AO2 RAB1454E11 P0000 T01670156 $"}
+{"ts_utc": "2026-11-30T15:24:53Z", "station": "EDDM", "obs_utc": "2026-11-30T15:20:00Z", "temp_c": 1, "dewp_c": 1, "speci": false, "raw": "METAR EDDM 301520Z AUTO 05002KT 1500 1200 R26R/1700N R26L/P2000N BR BKN002 01/01 Q1029 TEMPO 0700 FG OVC001"}
+{"ts_utc": "2026-11-30T15:24:53Z", "station": "EFHK", "obs_utc": "2026-11-30T15:20:00Z", "temp_c": 3, "dewp_c": 2, "speci": false, "raw": "METAR EFHK 301520Z 21013KT 8000 -RADZ FEW006 BKN008 03/02 Q1024 BECMG BKN010"}
+{"ts_utc": "2026-11-30T15:24:53Z", "station": "LLBG", "obs_utc": "2026-11-30T15:20:00Z", "temp_c": 22, "dewp_c": 10, "speci": false, "raw": "METAR LLBG 301520Z VRB03KT CAVOK 22/10 Q1009 REDZ NOSIG RMK SCT110 BKN140"}
