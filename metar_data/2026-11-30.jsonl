@@ -398,3 +398,9 @@
 {"ts_utc": "2026-11-30T05:44:40Z", "station": "ZBAA", "obs_utc": "2026-11-30T05:30:00Z", "temp_c": 16, "dewp_c": -11, "speci": false, "raw": "METAR ZBAA 300530Z 30011G19MPS CAVOK 16/M11 Q1014 WS R36L NOSIG"}
 {"ts_utc": "2026-11-30T05:44:40Z", "station": "ZSPD", "obs_utc": "2026-11-30T05:30:00Z", "temp_c": 21, "dewp_c": 7, "speci": false, "raw": "METAR ZSPD 300530Z 20006MPS CAVOK 21/07 Q1020 NOSIG"}
 {"ts_utc": "2026-11-30T05:44:40Z", "station": "LEMD", "obs_utc": "2026-11-30T05:40:00Z", "temp_c": 2, "dewp_c": 2, "speci": true, "raw": "SPECI LEMD 300540Z 12003KT 0300 R32R/0900N FG BKN001 02/02 Q1027 TEMPO 4000 BR"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "KATL", "obs_utc": "2026-11-30T05:49:00Z", "temp_c": 12, "dewp_c": 8, "speci": true, "raw": "SPECI KATL 300549Z 27011G19KT 10SM FEW035 SCT150 12/08 A2987 RMK AO2 $"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "EDDM", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": -1, "dewp_c": -2, "speci": false, "raw": "METAR EDDM 300550Z AUTO 10005KT 4500 -SN BR BKN020 BKN033 M01/M02 Q1029 RESN NOSIG"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "EFHK", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 2, "dewp_c": -1, "speci": false, "raw": "METAR EFHK 300550Z 20012KT 9999 FEW015 BKN017 02/M01 Q1027 BECMG BKN014"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "KLGA", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 13.3, "dewp_c": 10, "speci": false, "raw": "METAR KLGA 300551Z 18009KT 10SM BKN120 BKN250 13/10 A2984 RMK AO2 SLP104 T01330100 10133 20111 56043"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "KORD", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 0.6, "dewp_c": -4.4, "speci": false, "raw": "METAR KORD 300551Z 30008KT 10SM FEW028 01/M04 A2988 RMK AO2 SLP121 T00061044 10061 20006 400830006 51025 $"}
+{"ts_utc": "2026-11-30T05:53:50Z", "station": "LLBG", "obs_utc": "2026-11-30T06:00:00Z", "temp_c": 17, "dewp_c": 13, "speci": false, "raw": "METAR LLBG 300550Z VRB02KT CAVOK 17/13 Q1012 NOSIG"}
