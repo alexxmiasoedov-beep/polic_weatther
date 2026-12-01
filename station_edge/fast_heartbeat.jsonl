@@ -22529,3 +22529,13 @@
 {"ts_utc": "2026-12-01T09:12:27Z", "iteration": 8, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
 {"ts_utc": "2026-12-01T09:13:27Z", "iteration": 9, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
 {"ts_utc": "2026-12-01T09:14:27Z", "iteration": 10, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-01T09:14:33Z", "iteration": 1, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-01T09:15:32Z", "iteration": 2, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T09:16:33Z", "iteration": 3, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-01T09:17:32Z", "iteration": 4, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T09:18:32Z", "iteration": 5, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.8}
+{"ts_utc": "2026-12-01T09:19:32Z", "iteration": 6, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.8}
+{"ts_utc": "2026-12-01T09:20:32Z", "iteration": 7, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T09:21:33Z", "iteration": 8, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-01T09:22:32Z", "iteration": 9, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T09:23:32Z", "iteration": 10, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 0.8}
