@@ -22009,3 +22009,13 @@
 {"ts_utc": "2026-12-01T00:57:53Z", "iteration": 8, "active": ["los-angeles", "san-francisco", "seattle", "wellington"], "metar_stations": 4, "iter_seconds": 3.2}
 {"ts_utc": "2026-12-01T00:58:53Z", "iteration": 9, "active": ["los-angeles", "san-francisco", "seattle", "wellington"], "metar_stations": 4, "iter_seconds": 3.3}
 {"ts_utc": "2026-12-01T00:59:54Z", "iteration": 10, "active": ["los-angeles", "san-francisco", "seattle", "wellington"], "metar_stations": 4, "iter_seconds": 3.6}
+{"ts_utc": "2026-12-01T01:00:03Z", "iteration": 1, "active": ["los-angeles", "san-francisco", "seattle", "wellington"], "metar_stations": 4, "iter_seconds": 3.4}
+{"ts_utc": "2026-12-01T01:01:00Z", "iteration": 2, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T01:02:01Z", "iteration": 3, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 1.2}
+{"ts_utc": "2026-12-01T01:03:02Z", "iteration": 4, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 3.0}
+{"ts_utc": "2026-12-01T01:04:00Z", "iteration": 5, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.6}
+{"ts_utc": "2026-12-01T01:05:00Z", "iteration": 6, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-01T01:06:04Z", "iteration": 7, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 4.8}
+{"ts_utc": "2026-12-01T01:07:00Z", "iteration": 8, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.7}
+{"ts_utc": "2026-12-01T01:08:00Z", "iteration": 9, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-01T01:09:00Z", "iteration": 10, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.7}
