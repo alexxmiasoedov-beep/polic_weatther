@@ -860,3 +860,20 @@
 {"ts_utc": "2026-12-01T13:02:53Z", "station": "SBGR", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 24, "dewp_c": 19, "speci": false, "raw": "METAR SBGR 011300Z 07003KT 9999 SCT020 24/19 Q1019"}
 {"ts_utc": "2026-12-01T13:02:53Z", "station": "VHHH", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 23, "dewp_c": 18, "speci": false, "raw": "METAR VHHH 011300Z 11009KT 9999 FEW040 23/18 Q1022 NOSIG"}
 {"ts_utc": "2026-12-01T13:02:53Z", "station": "WSSS", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 011300Z 00000KT 9999 FEW018 BKN150 26/25 Q1013 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "CYYZ", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 4, "dewp_c": -4, "speci": false, "raw": "METAR CYYZ 011300Z 29006KT 15SM BKN041 04/M04 A3025 RMK SC7 SLP253"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "FACT", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 24, "dewp_c": 12, "speci": false, "raw": "METAR FACT 011300Z 17015KT CAVOK 24/12 Q1015 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "KBKF", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 4.1, "dewp_c": -8.6, "speci": false, "raw": "METAR KBKF 011258Z 17009KT 10SM FEW160 BKN220 04/M09 A2988 RMK AO2A SLP093 T00411086"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "LEMD", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 12, "dewp_c": 5, "speci": false, "raw": "METAR LEMD 011300Z 17003KT 120V230 CAVOK 12/05 Q1026 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "NZWN", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 13, "dewp_c": 7, "speci": false, "raw": "METAR NZWN 011300Z AUTO 20009KT 9999 NCD 13/07 Q1011"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "RCSS", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 21, "dewp_c": 17, "speci": false, "raw": "METAR RCSS 011300Z 11006KT 9999 FEW022 SCT200 21/17 Q1022 NOSIG RMK A3020"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "RJTT", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 13, "dewp_c": 10, "speci": false, "raw": "METAR RJTT 011300Z 27005KT CAVOK 13/10 Q1024 BECMG TL1430 33010KT"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "RKPK", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 10, "dewp_c": 7, "speci": false, "raw": "METAR RKPK 011300Z 01004KT 9000 NSC 10/07 Q1028"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "RKSI", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 8, "dewp_c": -1, "speci": false, "raw": "METAR RKSI 011300Z 01008KT CAVOK 08/M01 Q1030 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "RPLL", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 27, "dewp_c": 24, "speci": false, "raw": "METAR RPLL 011300Z 35005KT 290V050 9999 FEW025 SCT100 27/24 Q1016 NOSIG RMK A3000"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "SAEZ", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 24, "dewp_c": 19, "speci": false, "raw": "METAR SAEZ 011300Z 25006KT 9000 -RA SCT046 OVC070 24/19 Q1006 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "UUWW", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": -5, "dewp_c": -8, "speci": false, "raw": "METAR UUWW 011300Z 26004MPS CAVOK M05/M08 Q1029 R19/410550 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "WMKK", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 011300Z 09006KT 050V140 7000 -RA FEW010 FEW017CB SCT030 27/25 Q1013 RETSRA NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "ZBAA", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": -2, "dewp_c": -7, "speci": false, "raw": "METAR ZBAA 011300Z 07002MPS CAVOK M02/M07 Q1028 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "ZHHH", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 21, "dewp_c": 12, "speci": false, "raw": "METAR ZHHH 011300Z 09004MPS CAVOK 21/12 Q1020 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "ZSPD", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 16, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 011300Z 13004MPS CAVOK 16/15 Q1024 NOSIG"}
+{"ts_utc": "2026-12-01T13:12:03Z", "station": "ZUCK", "obs_utc": "2026-12-01T13:00:00Z", "temp_c": 13, "dewp_c": 12, "speci": false, "raw": "METAR ZUCK 011300Z 35002MPS 4000 BR NSC 13/12 Q1020 NOSIG"}
