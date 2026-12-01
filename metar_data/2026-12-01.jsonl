@@ -550,3 +550,11 @@
 {"ts_utc": "2026-12-01T08:08:13Z", "station": "ZSPD", "obs_utc": "2026-12-01T08:00:00Z", "temp_c": 19, "dewp_c": 13, "speci": false, "raw": "METAR ZSPD 010800Z 10005MPS CAVOK 19/13 Q1023 NOSIG"}
 {"ts_utc": "2026-12-01T08:08:13Z", "station": "ZUCK", "obs_utc": "2026-12-01T08:00:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 010800Z VRB01MPS 3500 BR NSC 15/13 Q1017 NOSIG"}
 {"ts_utc": "2026-12-01T08:17:20Z", "station": "WMKK", "obs_utc": "2026-12-01T08:00:00Z", "temp_c": 31, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 010800Z VRB04KT 9000 FEW017CB SCT018 31/26 Q1009 NOSIG"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "EDDM", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 0, "dewp_c": 0, "speci": false, "raw": "METAR EDDM 010820Z AUTO 08005KT 5000 BR BKN004 00/M00 Q1029 TEMPO 4000 BR BKN005"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "EFHK", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 4, "dewp_c": 4, "speci": false, "raw": "METAR EFHK 010820Z 21010KT 7000 -RADZ BKN005 04/04 Q1021 TEMPO 8000 BKN004"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "EGLC", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 12, "dewp_c": 10, "speci": false, "raw": "METAR EGLC 010820Z AUTO 20010KT 170V230 9999 -RA OVC011 12/10 Q1018"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "LIMC", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 0, "dewp_c": 0, "speci": false, "raw": "METAR LIMC 010820Z 36005KT 8000 SCT020 00/M00 Q1030 NOSIG"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "LLBG", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 21, "dewp_c": 7, "speci": false, "raw": "METAR LLBG 010820Z 21010KT 9999 FEW040 21/07 Q1012 NOSIG"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "LTAC", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 2, "dewp_c": -6, "speci": false, "raw": "METAR LTAC 010820Z 05016KT 9999 SCT023 BKN080 02/M06 Q1021 NOSIG"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "LTFM", "obs_utc": "2026-12-01T08:20:00Z", "temp_c": 5, "dewp_c": 1, "speci": false, "raw": "METAR LTFM 010820Z 03027KT 9999 -RA BKN014 BKN028 05/01 Q1029 NOSIG"}
+{"ts_utc": "2026-12-01T08:26:28Z", "station": "KSFO", "obs_utc": "2026-12-01T08:23:00Z", "temp_c": 13.3, "dewp_c": 12.8, "speci": true, "raw": "SPECI KSFO 010823Z 36004KT 7SM -RA FEW004 SCT011 OVC022 13/13 A2970 RMK AO2 P0001 T01330128"}
