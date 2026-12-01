@@ -1071,3 +1071,4 @@
 {"ts_utc": "2026-12-01T16:09:28Z", "station": "ZHHH", "obs_utc": "2026-12-01T16:00:00Z", "temp_c": 18, "dewp_c": 12, "speci": false, "raw": "METAR ZHHH 011600Z 04004MPS CAVOK 18/12 Q1020 NOSIG"}
 {"ts_utc": "2026-12-01T16:09:28Z", "station": "ZSPD", "obs_utc": "2026-12-01T16:00:00Z", "temp_c": 15, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 011600Z 15003MPS CAVOK 15/15 Q1024 NOSIG"}
 {"ts_utc": "2026-12-01T16:09:28Z", "station": "ZUCK", "obs_utc": "2026-12-01T16:00:00Z", "temp_c": 14, "dewp_c": 12, "speci": false, "raw": "METAR ZUCK 011600Z VRB01MPS 4000 BR NSC 14/12 Q1021 NOSIG"}
+{"ts_utc": "2026-12-01T16:18:49Z", "station": "MMMX", "obs_utc": "2026-12-01T16:14:00Z", "temp_c": 15, "dewp_c": 8, "speci": true, "raw": "SPECI MMMX 011614Z 00000KT 6SM SKC 15/08 A3044 NOSIG RMK HZY"}
