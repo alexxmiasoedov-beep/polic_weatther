@@ -152,6 +152,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "austin": {
+   "bucket": "76-77°F",
+   "prob_pct": 98.0,
+   "last": 98.0,
+   "bid": 87.0,
+   "ask": 97.0,
+   "consensus": null,
+   "fact": "KAUS 21Z (15:00 local) 25.0°C=77.0°F, rising (75.0→75.0→77.0); 5-min 24°C at 20:20Z; Td 16; 78 needs 25.6°C (+0.6°C); nocturnal 59",
+   "kalshi": "77-78 @94 (офсет)",
+   "cut": "00:25 Минск",
+   "bet": null,
+   "note": "лидер PM = Kalshi; NWS 78 и рост — риск 78-79 (ask 12) на 16:00 местного; правило вверх отключено → лидер; рынок 19:39 ставил 78-79 @69, METAR 20:53 вернул",
+   "ts_utc": "2026-12-02T21:26:30Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
