@@ -39,3 +39,5 @@
 {"ts_utc": "2026-12-02T00:11:05Z", "station": "ZHHH", "obs_utc": "2026-12-02T00:00:00Z", "temp_c": 14, "dewp_c": 14, "speci": false, "raw": "METAR ZHHH 020000Z 36002MPS 310V030 1800 R04/1300D R05L/1800N R05R/1700D -SHRA FEW007 14/14 Q1020 BECMG TL0140 3000"}
 {"ts_utc": "2026-12-02T00:11:05Z", "station": "ZSPD", "obs_utc": "2026-12-02T00:00:00Z", "temp_c": 17, "dewp_c": 17, "speci": false, "raw": "METAR ZSPD 020000Z 16004MPS CAVOK 17/17 Q1022 NOSIG"}
 {"ts_utc": "2026-12-02T00:11:05Z", "station": "ZUCK", "obs_utc": "2026-12-02T00:00:00Z", "temp_c": 13, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 020000Z 22001MPS 2000 BR NSC 13/13 Q1022 BECMG TL0140 3000"}
+{"ts_utc": "2026-12-02T00:20:11Z", "station": "KLAX", "obs_utc": "2026-12-02T00:12:00Z", "temp_c": 14.4, "dewp_c": 12.8, "speci": true, "raw": "SPECI KLAX 020012Z VRB06KT 1 3/4SM RA BR OVC044 14/13 A2944 RMK AO2 P0013 T01440128 $"}
+{"ts_utc": "2026-12-02T00:20:11Z", "station": "UUWW", "obs_utc": "2026-12-02T00:16:00Z", "temp_c": -5, "dewp_c": -6, "speci": true, "raw": "SPECI UUWW 020016Z 25003MPS 4900 -SHSN BKN016CB M05/M06 Q1028 R24/450540 NOSIG"}
