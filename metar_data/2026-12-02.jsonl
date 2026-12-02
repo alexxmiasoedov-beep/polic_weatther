@@ -1555,3 +1555,6 @@
 {"ts_utc": "2026-12-02T23:07:11Z", "station": "ZHHH", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 15, "dewp_c": 15, "speci": false, "raw": "METAR ZHHH 022300Z VRB01MPS 1800 BR SCT002 SCT010 OVC040 15/15 Q1024 BECMG TL2340 0300 FG VV002"}
 {"ts_utc": "2026-12-02T23:07:11Z", "station": "ZSPD", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 17, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 022300Z 24002MPS 6000 BKN023 17/15 Q1023 NOSIG"}
 {"ts_utc": "2026-12-02T23:07:11Z", "station": "ZUCK", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZUCK 022300Z VRB01MPS 4500 BR NSC 11/11 Q1024 BECMG TL2340 1700"}
+{"ts_utc": "2026-12-02T23:16:20Z", "station": "CYYZ", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 6, "dewp_c": 2, "speci": false, "raw": "METAR CYYZ 022300Z 13006KT 15SM FEW260 06/02 A3013 RMK CI1 CI TR SLP210"}
+{"ts_utc": "2026-12-02T23:16:20Z", "station": "RCSS", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 20, "dewp_c": 17, "speci": false, "raw": "METAR RCSS 022300Z VRB02KT 9999 FEW012 SCT150 20/17 Q1022 NOSIG RMK A3019"}
+{"ts_utc": "2026-12-02T23:16:20Z", "station": "WMKK", "obs_utc": "2026-12-02T23:00:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 022300Z 00000KT 9000 FEW010 FEW017CB 26/25 Q1011 NOSIG"}
