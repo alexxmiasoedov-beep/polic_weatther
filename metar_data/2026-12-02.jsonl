@@ -682,3 +682,11 @@
 {"ts_utc": "2026-12-02T10:16:59Z", "station": "RCSS", "obs_utc": "2026-12-02T10:00:00Z", "temp_c": 23, "dewp_c": 20, "speci": false, "raw": "METAR RCSS 021000Z 28004KT 9999 FEW020 BKN220 23/20 Q1021 NOSIG RMK A3015"}
 {"ts_utc": "2026-12-02T10:16:59Z", "station": "WMKK", "obs_utc": "2026-12-02T10:00:00Z", "temp_c": 31, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 021000Z 27004KT 200V330 9999 FEW017CB 31/26 Q1008 NOSIG"}
 {"ts_utc": "2026-12-02T10:16:59Z", "station": "UUWW", "obs_utc": "2026-12-02T10:14:00Z", "temp_c": -4, "dewp_c": -6, "speci": true, "raw": "SPECI UUWW 021014Z 20003MPS 9999 BKN009 M04/M06 Q1027 R24/420540 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "EDDM", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": -1, "dewp_c": -2, "speci": false, "raw": "METAR EDDM 021020Z AUTO 09005KT 3300 BR OVC003 OVC010 M01/M02 Q1031 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "EFHK", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 7, "dewp_c": 6, "speci": false, "raw": "METAR EFHK 021020Z 21013KT 7000 -DZ BKN004 07/06 Q1016 TEMPO 4000"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "EGLC", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 14, "dewp_c": 11, "speci": false, "raw": "METAR EGLC 021020Z AUTO 21010KT 170V230 9999 -RA BKN012 14/11 Q1022"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "LIMC", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 5, "dewp_c": 2, "speci": false, "raw": "METAR LIMC 021020Z VRB02KT 7000 NSC 05/02 Q1032 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "LLBG", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 15, "dewp_c": 14, "speci": false, "raw": "METAR LLBG 021020Z 17009KT 6000 RA FEW010 FEW025TCU BKN030 15/14 Q1014 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "LTAC", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 1, "dewp_c": 0, "speci": false, "raw": "METAR LTAC 021020Z 04014KT 9999 -SN BKN025 BKN080 01/M00 Q1018 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "LTFM", "obs_utc": "2026-12-02T10:20:00Z", "temp_c": 5, "dewp_c": 4, "speci": false, "raw": "METAR LTFM 021020Z 36032KT 9999 -SHRA BKN009 BKN022 05/04 Q1025 NOSIG"}
+{"ts_utc": "2026-12-02T10:26:08Z", "station": "SAEZ", "obs_utc": "2026-12-02T10:22:00Z", "temp_c": 15, "dewp_c": 12, "speci": true, "raw": "SPECI SAEZ 021022Z 19013KT 5000 -DZ BKN016 BKN024 15/12 Q1014 TEMPO 18015G25KT"}
