@@ -773,3 +773,6 @@
 {"ts_utc": "2026-12-02T11:39:30Z", "station": "WSSS", "obs_utc": "2026-12-02T11:30:00Z", "temp_c": 29, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 021130Z 36009KT 9999 FEW018TCU FEW020CB BKN300 29/25 Q1010 NOSIG"}
 {"ts_utc": "2026-12-02T11:39:30Z", "station": "ZBAA", "obs_utc": "2026-12-02T11:30:00Z", "temp_c": 5, "dewp_c": -1, "speci": false, "raw": "METAR ZBAA 021130Z 36002MPS CAVOK 05/M01 Q1023 NOSIG"}
 {"ts_utc": "2026-12-02T11:39:30Z", "station": "ZSPD", "obs_utc": "2026-12-02T11:30:00Z", "temp_c": 18, "dewp_c": 17, "speci": false, "raw": "METAR ZSPD 021130Z 17002MPS CAVOK 18/17 Q1020 NOSIG"}
+{"ts_utc": "2026-12-02T11:48:42Z", "station": "WMKK", "obs_utc": "2026-12-02T11:32:00Z", "temp_c": 26, "dewp_c": 24, "speci": true, "raw": "SPECI WMKK 021132Z 08013G24KT 020V120 1000 +TSRA SCT008 FEW017CB SCT030 26/24 Q1011 TEMPO 10010G25KT 0500 +TSRA"}
+{"ts_utc": "2026-12-02T11:48:42Z", "station": "LTAC", "obs_utc": "2026-12-02T11:38:00Z", "temp_c": 2, "dewp_c": 0, "speci": true, "raw": "SPECI LTAC 021138Z 04012KT 9999 BKN025 BKN080 02/00 Q1018 RESN NOSIG"}
+{"ts_utc": "2026-12-02T11:48:42Z", "station": "KSEA", "obs_utc": "2026-12-02T11:40:00Z", "temp_c": 6.7, "dewp_c": 4.4, "speci": true, "raw": "SPECI KSEA 021140Z 19005KT 10SM BKN008 BKN013 OVC038 07/04 A2999 RMK AO2 T00670044 $"}
