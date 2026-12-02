@@ -23729,3 +23729,13 @@
 {"ts_utc": "2026-12-02T03:57:22Z", "iteration": 8, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.0}
 {"ts_utc": "2026-12-02T03:58:22Z", "iteration": 9, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
 {"ts_utc": "2026-12-02T03:59:22Z", "iteration": 10, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-02T03:59:27Z", "iteration": 1, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-02T04:00:28Z", "iteration": 2, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.9}
+{"ts_utc": "2026-12-02T04:01:28Z", "iteration": 3, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.6}
+{"ts_utc": "2026-12-02T04:02:28Z", "iteration": 4, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.8}
+{"ts_utc": "2026-12-02T04:03:28Z", "iteration": 5, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.7}
+{"ts_utc": "2026-12-02T04:04:28Z", "iteration": 6, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.6}
+{"ts_utc": "2026-12-02T04:05:29Z", "iteration": 7, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 3.7}
+{"ts_utc": "2026-12-02T04:06:28Z", "iteration": 8, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.7}
+{"ts_utc": "2026-12-02T04:07:28Z", "iteration": 9, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.6}
+{"ts_utc": "2026-12-02T04:08:28Z", "iteration": 10, "active": ["beijing", "busan", "chongqing", "kuala-lumpur", "manila", "seoul", "shanghai", "singapore", "taipei", "tokyo", "wuhan"], "metar_stations": 11, "iter_seconds": 2.7}
