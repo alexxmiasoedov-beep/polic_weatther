@@ -1447,3 +1447,10 @@
 {"ts_utc": "2026-12-02T21:34:15Z", "station": "LFPB", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 8, "dewp_c": 7, "speci": false, "raw": "METAR LFPB 022130Z AUTO 16006KT CAVOK 08/07 Q1030 NOSIG"}
 {"ts_utc": "2026-12-02T21:34:15Z", "station": "VHHH", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 22, "dewp_c": 19, "speci": false, "raw": "METAR VHHH 022130Z 06003KT CAVOK 22/19 Q1020 NOSIG"}
 {"ts_utc": "2026-12-02T21:34:15Z", "station": "WSSS", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 022130Z 33003KT 9999 FEW018 BKN300 27/25 Q1011 NOSIG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "NZWN", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 18, "dewp_c": 14, "speci": false, "raw": "METAR NZWN 022130Z AUTO 35017KT 320V020 9999 BKN017/// 18/14 Q1016"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "RJTT", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 12, "dewp_c": 9, "speci": false, "raw": "METAR RJTT 022130Z 03002KT CAVOK 12/09 Q1022 NOSIG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "RKSI", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 9, "dewp_c": 9, "speci": false, "raw": "METAR RKSI 022130Z 04004KT 020V080 4000 BR FEW004 BKN040 OVC080 09/09 Q1017 NOSIG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "UUWW", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": -5, "dewp_c": -6, "speci": false, "raw": "METAR UUWW 022130Z 14003MPS 5000 BR SCT008 OVC030 M05/M06 Q1028 R24/550545 R01/420342 TEMPO 0300 FZFG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "WMKK", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 022130Z 00000KT 8000 FEW010 FEW017CB 26/25 Q1010 NOSIG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "ZBAA", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 1, "dewp_c": -9, "speci": false, "raw": "METAR ZBAA 022130Z VRB01MPS CAVOK 01/M09 Q1031 NOSIG"}
+{"ts_utc": "2026-12-02T21:43:40Z", "station": "ZSPD", "obs_utc": "2026-12-02T21:30:00Z", "temp_c": 17, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 022130Z 26001MPS 9999 BKN033 17/15 Q1022 NOSIG"}
