@@ -135,6 +135,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "atlanta": {
+   "bucket": "62-63°F",
+   "prob_pct": 71.0,
+   "last": 71.0,
+   "bid": 54.0,
+   "ask": 77.0,
+   "consensus": 62.2,
+   "fact": "KATL 19Z & 20Z 16.7°C=62.1°F plateau (15.6 at 18Z); 5-min 17°C; clear, Td 5; 64 needs 17.8°C; nocturnal 46",
+   "kalshi": "63-64 @93 (офсет)",
+   "cut": "23:25 Минск",
+   "bet": null,
+   "note": "лидер PM = станция = NBM 62,2 = Kalshi; 64-65 (36) — NWS 64, нужно +1.1°C после 15:26 местного при плато; холодная сторона",
+   "ts_utc": "2026-12-02T20:26:16Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
