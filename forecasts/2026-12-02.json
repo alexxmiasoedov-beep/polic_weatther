@@ -50,6 +50,23 @@
    "winner": "33°C",
    "hit": false,
    "pnl_pick": -1.0
+  },
+  "miami": {
+   "bucket": "84-85°F",
+   "prob_pct": 98.0,
+   "last": 98.0,
+   "bid": 96.0,
+   "ask": 99.0,
+   "consensus": 82.7,
+   "fact": "KMIA 17 UTC 28.9°C=84.0°F at 12:00 local, rising (80.1→82.9→84.0); dry (9% precip); nocturnal 79; 86 needs 30.0°C",
+   "kalshi": "84-85 @75, 86-87 @22",
+   "cut": "20:07 Минск",
+   "bet": null,
+   "note": "лидер PM = NWS 84 = станция; рынок почти решён после METAR 16:53Z; 86-87 (3) при ещё +1.1°C — правило вверх отключено",
+   "ts_utc": "2026-12-02T17:06:27Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
