@@ -13,9 +13,9 @@
    "bet": null,
    "note": "лидер PM = консенсус 31,75→32; 33°C 36 (вырос с 28)",
    "ts_utc": "2026-12-02T01:06:12Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "33°C",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "tel-aviv": {
    "bucket": "19°C",
@@ -30,9 +30,9 @@
    "bet": null,
    "note": "лидер PM почти решён; консенсус 15,85 на 3 холоднее — калибровка TLV после тёплой недели сбита (bias завышен), не сигнал",
    "ts_utc": "2026-12-02T01:06:12Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "19°C",
+   "hit": true,
+   "pnl_pick": 0.02
   },
   "kuala-lumpur": {
    "bucket": "34°C",
@@ -47,9 +47,41 @@
    "bet": null,
    "note": "лидер PM; консенсус 33,0 холоднее на 1 — один сигнал, факта нет; 33°C 21, 35°C 15",
    "ts_utc": "2026-12-02T01:06:12Z",
+   "winner": "33°C",
+   "hit": false,
+   "pnl_pick": -1.0
+  }
+ },
+ "top10": {
+  "atlanta": {
+   "strategy": "down@30",
+   "bucket": "62-63°F",
+   "ask": 42.0,
+   "ts_utc": "2026-12-01T22:57:43Z",
+   "hte": 30.0,
    "winner": null,
    "hit": null,
-   "pnl_pick": null
+   "pnl": null
+  },
+  "busan": {
+   "strategy": "lead:40-60@12",
+   "bucket": "19°C",
+   "ask": 46.0,
+   "ts_utc": "2026-12-02T02:55:45Z",
+   "hte": 12.1,
+   "winner": "19°C",
+   "hit": true,
+   "pnl": 1.174
+  },
+  "cape-town": {
+   "strategy": "tail@24",
+   "bucket": "22°C",
+   "ask": 31.0,
+   "ts_utc": "2026-12-01T22:02:15Z",
+   "hte": 24.0,
+   "winner": "23°C",
+   "hit": false,
+   "pnl": -1.0
   }
  }
 }
