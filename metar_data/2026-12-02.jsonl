@@ -510,3 +510,4 @@
 {"ts_utc": "2026-12-02T07:38:51Z", "station": "ZSPD", "obs_utc": "2026-12-02T07:30:00Z", "temp_c": 21, "dewp_c": 17, "speci": false, "raw": "METAR ZSPD 020730Z 18004MPS 140V200 CAVOK 21/17 Q1019 NOSIG"}
 {"ts_utc": "2026-12-02T07:38:51Z", "station": "KAUS", "obs_utc": "2026-12-02T07:31:00Z", "temp_c": 13.9, "dewp_c": 13.3, "speci": true, "raw": "SPECI KAUS 020731Z 18004KT 10SM BKN019 14/13 A3004 RMK AO2 T01390133"}
 {"ts_utc": "2026-12-02T07:38:51Z", "station": "KLAX", "obs_utc": "2026-12-02T07:31:00Z", "temp_c": 13.9, "dewp_c": 12.2, "speci": true, "raw": "SPECI KLAX 020731Z 05010G18KT 7SM -RA SCT007 BKN014 OVC033 14/12 A2949 RMK AO2 P0006 T01390122 $"}
+{"ts_utc": "2026-12-02T07:48:01Z", "station": "KLAX", "obs_utc": "2026-12-02T07:45:00Z", "temp_c": 13.9, "dewp_c": 12.2, "speci": true, "raw": "SPECI KLAX 020745Z 05009KT 8SM -RA FEW007 SCT014 OVC028 14/12 A2949 RMK AO2 P0008 T01390122 $"}
