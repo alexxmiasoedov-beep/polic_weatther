@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "64-65°F",
+   "prob_pct": 78.0,
+   "last": 78.0,
+   "bid": 47.0,
+   "ask": 80.0,
+   "consensus": 62.4,
+   "fact": "KSFO 19Z & 20Z 17.2°C=63.0°F (jump 57.9→63.0 at 11:00 local), clear, Td 9, offshore flow; 64 needs 17.8°C",
+   "kalshi": "64-65 @92, 66-67 @10",
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM = Kalshi; консенсус 62,4 / NBM 62,2 / NWS 62 холоднее — ясный день с сухим воздухом, модели отстают; 62-63 (39) если 63 станет максимумом",
+   "ts_utc": "2026-12-02T20:06:23Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
