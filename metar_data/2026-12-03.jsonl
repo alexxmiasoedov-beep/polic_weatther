@@ -826,3 +826,5 @@
 {"ts_utc": "2026-12-03T12:09:56Z", "station": "ZHHH", "obs_utc": "2026-12-03T12:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR ZHHH 031200Z 03003MPS 4500 HZ BKN026 14/10 Q1022 NOSIG"}
 {"ts_utc": "2026-12-03T12:09:56Z", "station": "ZSPD", "obs_utc": "2026-12-03T12:00:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZSPD 031200Z 02003MPS 6000 BKN030 15/13 Q1026 NOSIG"}
 {"ts_utc": "2026-12-03T12:09:56Z", "station": "ZUCK", "obs_utc": "2026-12-03T12:00:00Z", "temp_c": 14, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 031200Z 36003MPS 4000 BR NSC 14/13 Q1018 NOSIG"}
+{"ts_utc": "2026-12-03T12:19:06Z", "station": "WMKK", "obs_utc": "2026-12-03T12:00:00Z", "temp_c": 24, "dewp_c": 24, "speci": false, "raw": "METAR WMKK 031200Z VRB09KT 1000 +TSRA SCT004 FEW017CB SCT028 24/24 Q1009 TEMPO 2000 +TSRA"}
+{"ts_utc": "2026-12-03T12:19:06Z", "station": "KHOU", "obs_utc": "2026-12-03T12:14:00Z", "temp_c": 23.3, "dewp_c": 22.8, "speci": true, "raw": "SPECI KHOU 031214Z 18011KT 10SM SCT009 OVC012 23/23 A2988 RMK AO2 LTG DSNT NE AND E T02330228"}
