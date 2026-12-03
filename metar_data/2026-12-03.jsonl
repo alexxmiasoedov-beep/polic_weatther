@@ -124,3 +124,10 @@
 {"ts_utc": "2026-12-03T01:34:23Z", "station": "NZWN", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 20, "dewp_c": 13, "speci": false, "raw": "METAR NZWN 030130Z AUTO 33020G31KT 9999 NCD 20/13 Q1016"}
 {"ts_utc": "2026-12-03T01:34:23Z", "station": "VHHH", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 27, "dewp_c": 19, "speci": false, "raw": "METAR VHHH 030130Z 35004KT CAVOK 27/19 Q1021 NOSIG"}
 {"ts_utc": "2026-12-03T01:34:23Z", "station": "WSSS", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 30, "dewp_c": 26, "speci": false, "raw": "METAR WSSS 030130Z 01005KT 320V040 9999 FEW016 FEW020TCU BKN300 30/26 Q1013 NOSIG"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "RCSS", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 26, "dewp_c": 18, "speci": false, "raw": "METAR RCSS 030130Z VRB02KT 9999 FEW012 26/18 Q1022 NOSIG RMK A3020"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "RJTT", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 14, "dewp_c": 11, "speci": false, "raw": "METAR RJTT 030130Z 07004KT 9999 FEW011 BKN014 BKN/// 14/11 Q1019 BECMG TL0200 20010KT SCT015"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "RKSI", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 7, "dewp_c": 3, "speci": false, "raw": "METAR RKSI 030130Z 32011KT 9999 -RA FEW020 BKN050 OVC080 07/03 Q1021 NOSIG"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "UUWW", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": -5, "dewp_c": -6, "speci": false, "raw": "METAR UUWW 030130Z 12004MPS 3400 BR OVC005 M05/M06 Q1028 R24/550545 R01/420342 NOSIG"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "WMKK", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 29, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 030130Z 03003KT 330V100 9999 FEW018 29/26 Q1012 NOSIG"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "ZBAA", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 4, "dewp_c": -11, "speci": false, "raw": "METAR ZBAA 030130Z 02004MPS 350V060 CAVOK 04/M11 Q1032 NOSIG"}
+{"ts_utc": "2026-12-03T01:43:30Z", "station": "ZSPD", "obs_utc": "2026-12-03T01:30:00Z", "temp_c": 19, "dewp_c": 14, "speci": false, "raw": "METAR ZSPD 030130Z 31006MPS 7000 BKN020 19/14 Q1024 NOSIG"}
