@@ -64,3 +64,5 @@
 {"ts_utc": "2026-12-03T00:39:26Z", "station": "ZBAA", "obs_utc": "2026-12-03T00:30:00Z", "temp_c": 3, "dewp_c": -10, "speci": false, "raw": "METAR ZBAA 030030Z 02002MPS 350V060 CAVOK 03/M10 Q1032 NOSIG"}
 {"ts_utc": "2026-12-03T00:39:26Z", "station": "ZSPD", "obs_utc": "2026-12-03T00:30:00Z", "temp_c": 18, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 030030Z 28003MPS 6000 BKN020 18/15 Q1023 NOSIG"}
 {"ts_utc": "2026-12-03T00:39:26Z", "station": "RKPK", "obs_utc": "2026-12-03T00:33:00Z", "temp_c": 14, "dewp_c": 14, "speci": true, "raw": "SPECI RKPK 030033Z 36001KT 0800 FG SCT003 BKN030 14/14 Q1017 RMK CIG030"}
+{"ts_utc": "2026-12-03T00:48:44Z", "station": "MMMX", "obs_utc": "2026-12-03T00:42:00Z", "temp_c": 18, "dewp_c": 5, "speci": true, "raw": "SPECI MMMX 030042Z 12008KT 8SM SKC 18/05 A3027 NOSIG RMK HZY CI"}
+{"ts_utc": "2026-12-03T00:48:44Z", "station": "RKPK", "obs_utc": "2026-12-03T00:42:00Z", "temp_c": 14, "dewp_c": 14, "speci": true, "raw": "SPECI RKPK 030042Z 31001KT 1200 BR FEW005 BKN020 BKN030 14/14 Q1017 RMK CIG020"}
