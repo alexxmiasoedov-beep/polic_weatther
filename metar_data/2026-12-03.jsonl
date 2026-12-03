@@ -1430,3 +1430,5 @@
 {"ts_utc": "2026-12-03T21:26:04Z", "station": "LTAC", "obs_utc": "2026-12-03T21:20:00Z", "temp_c": 3, "dewp_c": 2, "speci": false, "raw": "METAR LTAC 032120Z 04005KT 9999 SCT025 BKN080 03/02 Q1020 NOSIG"}
 {"ts_utc": "2026-12-03T21:26:04Z", "station": "LTFM", "obs_utc": "2026-12-03T21:20:00Z", "temp_c": 5, "dewp_c": 1, "speci": false, "raw": "METAR LTFM 032120Z 01011KT 9999 FEW018 BKN028 05/01 Q1029 NOSIG"}
 {"ts_utc": "2026-12-03T21:26:04Z", "station": "UUWW", "obs_utc": "2026-12-03T21:25:00Z", "temp_c": -6, "dewp_c": -7, "speci": true, "raw": "SPECI UUWW 032125Z 18005MPS 1200 1100SW R19/P2000D SN BKN008 OVC030 M06/M07 Q1020 R19/490526 NOSIG"}
+{"ts_utc": "2026-12-03T21:28:28Z", "station": "EHAM", "obs_utc": "2026-12-03T21:25:00Z", "temp_c": 8, "dewp_c": 8, "speci": false, "raw": "METAR EHAM 032125Z 11006KT 1100 R18C/1700N R27/1600U R18R/1000N R06/P2000N BCFG BR BKN001 BKN002 08/08 Q1038 NOSIG"}
+{"ts_utc": "2026-12-03T21:28:28Z", "station": "KBKF", "obs_utc": "2026-12-03T21:25:00Z", "temp_c": 5, "dewp_c": 3, "speci": true, "raw": "SPECI KBKF 032125Z 32016KT 10SM OVC010 05/03 A2982 RMK AO2A SLP084"}
