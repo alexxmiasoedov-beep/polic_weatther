@@ -981,3 +981,5 @@
 {"ts_utc": "2026-12-03T14:38:59Z", "station": "ZBAA", "obs_utc": "2026-12-03T14:30:00Z", "temp_c": 3, "dewp_c": -3, "speci": false, "raw": "METAR ZBAA 031430Z 15002MPS CAVOK 03/M03 Q1024 NOSIG"}
 {"ts_utc": "2026-12-03T14:38:59Z", "station": "ZSPD", "obs_utc": "2026-12-03T14:30:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZSPD 031430Z 01003MPS 350V060 6000 BKN013 15/13 Q1026 NOSIG"}
 {"ts_utc": "2026-12-03T14:38:59Z", "station": "KSFO", "obs_utc": "2026-12-03T14:33:00Z", "temp_c": 13.3, "dewp_c": 11.1, "speci": true, "raw": "SPECI KSFO 031433Z 00000KT 10SM -RA BKN024 OVC032 13/11 A2998 RMK AO2 RAB1358 P0001 T01330111"}
+{"ts_utc": "2026-12-03T14:48:10Z", "station": "RCSS", "obs_utc": "2026-12-03T14:30:00Z", "temp_c": 24, "dewp_c": 20, "speci": false, "raw": "METAR RCSS 031430Z 09015KT 9999 FEW015 SCT150 24/20 Q1021 NOSIG RMK A3015"}
+{"ts_utc": "2026-12-03T14:48:10Z", "station": "KSEA", "obs_utc": "2026-12-03T14:42:00Z", "temp_c": 6.1, "dewp_c": 5.6, "speci": true, "raw": "SPECI KSEA 031442Z 05006KT 1/4SM R16L/P6000FT -RA BR SCT005 OVC034 06/06 A2974 RMK AO2 SFC VIS 6 P0003 T00610056 $"}
