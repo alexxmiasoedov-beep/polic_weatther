@@ -26133,3 +26133,13 @@
 {"ts_utc": "2026-12-03T17:41:50Z", "iteration": 8, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 4.1}
 {"ts_utc": "2026-12-03T17:42:49Z", "iteration": 9, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.2}
 {"ts_utc": "2026-12-03T17:43:49Z", "iteration": 10, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 3.0}
+{"ts_utc": "2026-12-03T17:44:13Z", "iteration": 1, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 14.6}
+{"ts_utc": "2026-12-03T17:45:15Z", "iteration": 2, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 16.0}
+{"ts_utc": "2026-12-03T17:46:01Z", "iteration": 3, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.1}
+{"ts_utc": "2026-12-03T17:47:01Z", "iteration": 4, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.2}
+{"ts_utc": "2026-12-03T17:48:01Z", "iteration": 5, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.6}
+{"ts_utc": "2026-12-03T17:49:01Z", "iteration": 6, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.5}
+{"ts_utc": "2026-12-03T17:50:01Z", "iteration": 7, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.3}
+{"ts_utc": "2026-12-03T17:51:01Z", "iteration": 8, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.2}
+{"ts_utc": "2026-12-03T17:52:01Z", "iteration": 9, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.5}
+{"ts_utc": "2026-12-03T17:53:05Z", "iteration": 10, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 6.0}
