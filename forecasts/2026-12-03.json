@@ -135,6 +135,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "atlanta": {
+   "bucket": "64-65°F",
+   "prob_pct": 23.0,
+   "last": 23.0,
+   "bid": 29.0,
+   "ask": 69.0,
+   "consensus": 65.0,
+   "fact": "KATL SPECI 20:22Z (15:22 local) 17.8°C=64.0°F printed; 20Z 17.2°C=63.0, rising with Td 12.8 (warm advection); 66 needs 18.9°C",
+   "kalshi": "64-65 @97",
+   "cut": "23:25 Минск",
+   "bet": null,
+   "note": "ОТКЛОНЕНИЕ от лидера по last (62-63 @93 — устаревшая сделка, bid 7 vs 29): факт станции 64.0 уже напечатан в SPECI + Kalshi 97 + стакан за 64-65; NWS 65; рост продолжается — 66-67 (3) при ещё +1.1°C",
+   "ts_utc": "2026-12-03T20:26:00Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
