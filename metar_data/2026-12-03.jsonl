@@ -1224,3 +1224,4 @@
 {"ts_utc": "2026-12-03T18:11:30Z", "station": "ZSPD", "obs_utc": "2026-12-03T18:00:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZSPD 031800Z VRB01MPS 5000 BR BKN030 15/13 Q1024 NOSIG"}
 {"ts_utc": "2026-12-03T18:11:30Z", "station": "ZUCK", "obs_utc": "2026-12-03T18:00:00Z", "temp_c": 14, "dewp_c": 14, "speci": false, "raw": "METAR ZUCK 031800Z 17002MPS 3000 BR BKN043 14/14 Q1016 NOSIG"}
 {"ts_utc": "2026-12-03T18:11:30Z", "station": "KSFO", "obs_utc": "2026-12-03T18:08:00Z", "temp_c": 12.2, "dewp_c": 11.1, "speci": true, "raw": "SPECI KSFO 031808Z 30012G27KT 3SM RA BR FEW006 BKN015 OVC023 12/11 A3002 RMK AO2 PK WND 28027/1804 P0009 T01220111"}
+{"ts_utc": "2026-12-03T18:20:50Z", "station": "UUWW", "obs_utc": "2026-12-03T18:14:00Z", "temp_c": -6, "dewp_c": -7, "speci": true, "raw": "SPECI UUWW 031814Z 17005MPS 1700 1400SE R24/P2000U SN BKN009 OVC030 M06/M07 Q1022 R24/590526 NOSIG"}
