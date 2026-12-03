@@ -1024,3 +1024,10 @@
 {"ts_utc": "2026-12-03T15:16:15Z", "station": "ZHHH", "obs_utc": "2026-12-03T15:00:00Z", "temp_c": 13, "dewp_c": 9, "speci": false, "raw": "METAR ZHHH 031500Z 03002MPS 350V050 4500 HZ SCT013 OVC020 13/09 Q1022 NOSIG"}
 {"ts_utc": "2026-12-03T15:16:15Z", "station": "ZSPD", "obs_utc": "2026-12-03T15:00:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZSPD 031500Z VRB01MPS 6000 BKN013 BKN030 15/13 Q1026 BECMG TL1530 BKN015"}
 {"ts_utc": "2026-12-03T15:16:15Z", "station": "ZUCK", "obs_utc": "2026-12-03T15:00:00Z", "temp_c": 15, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 031500Z 02003MPS 3500 BR BKN050 15/13 Q1017 NOSIG"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "EDDM", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": -2, "dewp_c": -3, "speci": false, "raw": "METAR EDDM 031520Z AUTO 02003KT 320V100 3600 1700 BR OVC002 M02/M03 Q1036 TEMPO OVC001"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "EFHK", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 2, "dewp_c": 1, "speci": false, "raw": "METAR EFHK 031520Z 28008KT 9999 FEW011 02/01 Q1020 NOSIG"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "EGLC", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 11, "dewp_c": 10, "speci": false, "raw": "METAR EGLC 031520Z AUTO 06003KT 2300 RADZ BKN003 BKN007 OVC016 11/10 Q1034"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "LIMC", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 7, "dewp_c": 2, "speci": false, "raw": "METAR LIMC 031520Z 20004KT CAVOK 07/02 Q1033 NOSIG"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "LLBG", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 15, "dewp_c": 14, "speci": false, "raw": "METAR LLBG 031520Z 14007KT 9999 -RA SCT043 SCT049 15/14 Q1020 TEMPO 6000 RA"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "LTAC", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 4, "dewp_c": 2, "speci": false, "raw": "METAR LTAC 031520Z 10007KT 080V140 7000 -RA FEW010 BKN025 BKN080 04/02 Q1019 NOSIG"}
+{"ts_utc": "2026-12-03T15:25:32Z", "station": "LTFM", "obs_utc": "2026-12-03T15:20:00Z", "temp_c": 4, "dewp_c": 2, "speci": false, "raw": "METAR LTFM 031520Z 36022KT 9999 BKN009 BKN022 04/02 Q1027 NOSIG"}
