@@ -50,6 +50,23 @@
    "winner": "34°C",
    "hit": true,
    "pnl_pick": 0.852
+  },
+  "miami": {
+   "bucket": "84-85°F",
+   "prob_pct": 73.0,
+   "last": 73.0,
+   "bid": 53.0,
+   "ask": 75.0,
+   "consensus": 82.8,
+   "fact": "KMIA 15Z–17Z 28.3°C=82.9°F plateau (12:00 local); 5-min 28°C; 84 needs 28.9°C (+0.6°C); showers 31%; nocturnal 79",
+   "kalshi": "83-84 @65, 85-86 @32 (офсет)",
+   "cut": "20:07 Минск",
+   "bet": null,
+   "note": "лидер PM = NBM 84,3 = NWS 85; станция стоит на 82.9 три часа — 82-83 (29, растёт с 15) реальный риск, но плато в полдень не признак остывания; правило: лидер",
+   "ts_utc": "2026-12-03T17:05:53Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
