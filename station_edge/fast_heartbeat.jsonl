@@ -26083,3 +26083,13 @@
 {"ts_utc": "2026-12-03T16:55:48Z", "iteration": 8, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.0}
 {"ts_utc": "2026-12-03T16:56:48Z", "iteration": 9, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.2}
 {"ts_utc": "2026-12-03T16:57:49Z", "iteration": 10, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.8}
+{"ts_utc": "2026-12-03T16:57:55Z", "iteration": 1, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-03T16:58:55Z", "iteration": 2, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-03T16:59:58Z", "iteration": 3, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 3.2}
+{"ts_utc": "2026-12-03T17:00:57Z", "iteration": 4, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.6}
+{"ts_utc": "2026-12-03T17:01:57Z", "iteration": 5, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.5}
+{"ts_utc": "2026-12-03T17:02:58Z", "iteration": 6, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 4.0}
+{"ts_utc": "2026-12-03T17:04:17Z", "iteration": 7, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 22.4}
+{"ts_utc": "2026-12-03T17:04:57Z", "iteration": 8, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.3}
+{"ts_utc": "2026-12-03T17:05:58Z", "iteration": 9, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 4.0}
+{"ts_utc": "2026-12-03T17:06:57Z", "iteration": 10, "active": ["atlanta", "buenos-aires", "miami", "sao-paulo", "toronto"], "metar_stations": 5, "iter_seconds": 2.5}
