@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "58-59°F",
+   "prob_pct": 63.0,
+   "last": 63.0,
+   "bid": 53.0,
+   "ask": 80.0,
+   "consensus": 59.5,
+   "fact": "KSFO day max 13.9°C=57.0°F (00:53 & 04–06 local), 20Z 13.3°C=55.9°F in -RA; post-frontal: wind 290/11, BKN047; rain 100%/34 mm; 58 needs 14.4°C (+1.1°C)",
+   "kalshi": "57-58 @56, 59-60 @40 (офсет)",
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM = NWS 59 = консенсус 59,5 (прояснение после фронта); NBM 57,0 и Kalshi за 56-57 (21, ask 47); запас 0,6°C < 1°C и нет остывания — фейд запрещён (урок ATL 29.11); риск 56-57 высокий",
+   "ts_utc": "2026-12-03T20:05:53Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
