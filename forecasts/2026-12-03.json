@@ -13,9 +13,9 @@
    "bet": null,
    "note": "лидер PM (спор с 33°C @44); консенсус 31,05 — холодная сторона = лидер",
    "ts_utc": "2026-12-03T01:06:20Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "33°C",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "tel-aviv": {
    "bucket": "17°C",
@@ -30,9 +30,9 @@
    "bet": null,
    "note": "ничья 17/18 по last 41 (bid 37 vs 39); при равных сигналах холодная сторона; консенсус 14,95 (калибровка TLV сбита, но направление холоднее)",
    "ts_utc": "2026-12-03T01:06:20Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "17°C",
+   "hit": true,
+   "pnl_pick": 1.439
   },
   "kuala-lumpur": {
    "bucket": "34°C",
@@ -47,9 +47,21 @@
    "bet": null,
    "note": "лидер PM; консенсус 32,25 холоднее на 2 — один сигнал без факта; 33°C 34",
    "ts_utc": "2026-12-03T01:06:20Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "34°C",
+   "hit": true,
+   "pnl_pick": 0.852
+  }
+ },
+ "top10": {
+  "busan": {
+   "strategy": "lead:40-60@12",
+   "skip": true,
+   "winner": "21°C"
+  },
+  "cape-town": {
+   "strategy": "tail@24",
+   "skip": true,
+   "winner": "22°C"
   }
  }
 }
