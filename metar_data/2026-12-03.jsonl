@@ -38,3 +38,6 @@
 {"ts_utc": "2026-12-03T00:11:57Z", "station": "ZHHH", "obs_utc": "2026-12-03T00:00:00Z", "temp_c": 15, "dewp_c": 15, "speci": false, "raw": "METAR ZHHH 030000Z 02002MPS 340V040 2500 BR FEW007 OVC040 15/15 Q1025 BECMG TL0040 3000"}
 {"ts_utc": "2026-12-03T00:11:57Z", "station": "ZSPD", "obs_utc": "2026-12-03T00:00:00Z", "temp_c": 17, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 030000Z VRB01MPS 6000 BKN020 17/15 Q1023 NOSIG"}
 {"ts_utc": "2026-12-03T00:11:57Z", "station": "ZUCK", "obs_utc": "2026-12-03T00:00:00Z", "temp_c": 11, "dewp_c": 11, "speci": false, "raw": "METAR ZUCK 030000Z VRB01MPS 2800 BR FEW033 11/11 Q1025 BECMG TL0140 3200"}
+{"ts_utc": "2026-12-03T00:21:06Z", "station": "WMKK", "obs_utc": "2026-12-03T00:00:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 030000Z 00000KT 9999 FEW018 27/25 Q1011 NOSIG"}
+{"ts_utc": "2026-12-03T00:21:06Z", "station": "RKPK", "obs_utc": "2026-12-03T00:01:00Z", "temp_c": 13, "dewp_c": 13, "speci": true, "raw": "SPECI RKPK 030001Z 03001KT 0200 -DZ FG VV002 13/13 Q1017 RMK CIG002"}
+{"ts_utc": "2026-12-03T00:21:06Z", "station": "RKPK", "obs_utc": "2026-12-03T00:15:00Z", "temp_c": 14, "dewp_c": 13, "speci": true, "raw": "SPECI RKPK 030015Z 04002KT 0200 FG VV002 14/13 Q1017 RMK CIG002"}
