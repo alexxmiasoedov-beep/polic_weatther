@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "58-59°F",
+   "prob_pct": 63.0,
+   "last": 63.0,
+   "bid": 52.0,
+   "ask": 74.0,
+   "consensus": 58.2,
+   "fact": "KSFO 20Z 15.0°C=59.0°F at 12:00 local (57.0→57.0→59.0); 5-min 14°C at 19:15Z; W wind 14 kt, broken clouds; 60 needs 15.6°C (+0.6°C)",
+   "kalshi": null,
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM = консенсус 58,2 = NWS 59 = станция (59.0 в корзине); 60-61 (29) при +0.6°C — правило вверх отключено",
+   "ts_utc": "2026-12-04T20:06:06Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
