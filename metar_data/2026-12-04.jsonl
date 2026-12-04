@@ -1505,3 +1505,5 @@
 {"ts_utc": "2026-12-04T22:13:14Z", "station": "ZHHH", "obs_utc": "2026-12-04T22:00:00Z", "temp_c": 20, "dewp_c": 19, "speci": false, "raw": "METAR ZHHH 042200Z 08003MPS 9000 NSC 20/19 Q1005 NOSIG"}
 {"ts_utc": "2026-12-04T22:13:14Z", "station": "ZSPD", "obs_utc": "2026-12-04T22:00:00Z", "temp_c": 19, "dewp_c": 17, "speci": false, "raw": "METAR ZSPD 042200Z 19004MPS CAVOK 19/17 Q1013 NOSIG"}
 {"ts_utc": "2026-12-04T22:13:14Z", "station": "ZUCK", "obs_utc": "2026-12-04T22:00:00Z", "temp_c": 13, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 042200Z 17001MPS 1600 BR NSC 13/13 Q1004 NOSIG"}
+{"ts_utc": "2026-12-04T22:22:30Z", "station": "EFHK", "obs_utc": "2026-12-04T22:20:00Z", "temp_c": 3, "dewp_c": 3, "speci": false, "raw": "METAR EFHK 042220Z 27004KT 4500 BR FEW002 BKN003 03/03 Q1030 TEMPO 2500"}
+{"ts_utc": "2026-12-04T22:22:30Z", "station": "LLBG", "obs_utc": "2026-12-04T22:20:00Z", "temp_c": 14, "dewp_c": 12, "speci": false, "raw": "METAR LLBG 042220Z 16008KT 9999 -RA SCT040 14/12 Q1016 TEMPO 4000 SHRA FEW020TCU RMK SCT070"}
