@@ -50,3 +50,4 @@
 {"type": "resolve", "rule": "nws5", "slug": "atlanta", "d": "2026-12-03", "winner": "62-63°F", "hit": false, "pnl": -1.0, "ts_utc": "2026-12-04T08:01:53Z"}
 {"type": "resolve", "rule": "nws5", "slug": "austin", "d": "2026-12-03", "winner": "82-83°F", "hit": true, "pnl": 0.408, "ts_utc": "2026-12-04T09:05:45Z"}
 {"type": "resolve", "rule": "nws5", "slug": "chicago", "d": "2026-12-03", "winner": "58-59°F", "hit": false, "pnl": -1.0, "ts_utc": "2026-12-04T09:05:45Z"}
+{"type": "entry", "rule": "nws5", "slug": "san-francisco", "d": "2026-12-04", "ts_utc": "2026-12-04T20:27:45Z", "snap_ts": "2026-12-04T20:27:45Z", "local": "12:27", "bucket": "60-61°F", "lead": "58-59°F", "lead_last": 49.0, "last": 38.0, "bid": 27.0, "ask": 68.0, "entry": 69.0, "size": 1.0, "t_cur": 60.8, "t_hmax": 59.0, "obs_local": "12:10", "obs_src": "tenth", "obs_age_min": 18, "unit": "F", "src": "fast", "price_src": "clob", "book_best_size": 5.0, "book_depth5": 87.0}
