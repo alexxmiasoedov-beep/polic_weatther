@@ -64,9 +64,9 @@
    "bet": null,
    "note": "лидер PM = NBM 84,3 = NWS 85; станция стоит на 82.9 три часа — 82-83 (29, растёт с 15) реальный риск, но плато в полдень не признак остывания; правило: лидер",
    "ts_utc": "2026-12-03T17:05:53Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "86-87°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "houston": {
    "bucket": "80-81°F",
@@ -81,9 +81,9 @@
    "bet": null,
    "note": "лидер PM = станция = NWS 81 = Kalshi; 82-83 (28) требует 27.8°C при влажном воздухе",
    "ts_utc": "2026-12-03T19:05:48Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "80-81°F",
+   "hit": true,
+   "pnl_pick": 0.786
   },
   "dallas": {
    "bucket": "66-67°F",
@@ -98,9 +98,9 @@
    "bet": null,
    "note": "лидер PM; NBM 71,7 / NWS 74 / консенсус 70,7 намного теплее — рынок не верит прогреву под облаками; 68-69 (33); холодная сторона = лидер",
    "ts_utc": "2026-12-03T19:05:50Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "64-65°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "los-angeles": {
    "bucket": "66-67°F",
@@ -115,9 +115,9 @@
    "bet": null,
    "note": "лидер PM = консенсус 66,5 = NWS 67 = Kalshi; 68-69 (31) при продолжении прогрева",
    "ts_utc": "2026-12-03T19:05:48Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "70-71°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "san-francisco": {
    "bucket": "58-59°F",
@@ -132,9 +132,9 @@
    "bet": null,
    "note": "лидер PM = NWS 59 = консенсус 59,5 (прояснение после фронта); NBM 57,0 и Kalshi за 56-57 (21, ask 47); запас 0,6°C < 1°C и нет остывания — фейд запрещён (урок ATL 29.11); риск 56-57 высокий",
    "ts_utc": "2026-12-03T20:05:53Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "56-57°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "atlanta": {
    "bucket": "64-65°F",
@@ -149,9 +149,9 @@
    "bet": null,
    "note": "ОТКЛОНЕНИЕ от лидера по last (62-63 @93 — устаревшая сделка, bid 7 vs 29): факт станции 64.0 уже напечатан в SPECI + Kalshi 97 + стакан за 64-65; NWS 65; рост продолжается — 66-67 (3) при ещё +1.1°C",
    "ts_utc": "2026-12-03T20:26:00Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "62-63°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "austin": {
    "bucket": "82-83°F",
@@ -166,9 +166,9 @@
    "bet": null,
    "note": "лидер PM = станция = Kalshi; NWS 81 бюст вниз; 84-85 (4) при +0.6°C — одиночная 5-минутка 29°C без запаса не считается; рынок решён",
    "ts_utc": "2026-12-03T21:26:08Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "82-83°F",
+   "hit": true,
+   "pnl_pick": 0.031
   }
  },
  "top10": {
@@ -181,6 +181,16 @@
    "strategy": "tail@24",
    "skip": true,
    "winner": "22°C"
+  },
+  "atlanta": {
+   "strategy": "down@30",
+   "skip": true,
+   "winner": "62-63°F"
+  },
+  "munich": {
+   "strategy": "lead:50-70@18",
+   "skip": true,
+   "winner": "-1°C"
   }
  }
 }
