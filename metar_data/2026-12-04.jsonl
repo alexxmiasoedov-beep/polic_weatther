@@ -894,3 +894,20 @@
 {"ts_utc": "2026-12-04T13:03:53Z", "station": "SBGR", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 21, "dewp_c": 16, "speci": false, "raw": "METAR SBGR 041300Z 08012KT 9999 BKN021 BKN046 21/16 Q1024"}
 {"ts_utc": "2026-12-04T13:03:53Z", "station": "VHHH", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 25, "dewp_c": 20, "speci": false, "raw": "METAR VHHH 041300Z 10012KT 9999 -RA FEW020 SCT030 25/20 Q1016 NOSIG"}
 {"ts_utc": "2026-12-04T13:03:53Z", "station": "WSSS", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 28, "dewp_c": 25, "speci": false, "raw": "METAR WSSS 041300Z 34003KT 9999 FEW016 SCT160 28/25 Q1009 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "CYYZ", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 7, "dewp_c": 4, "speci": false, "raw": "METAR CYYZ 041300Z 09006KT 5SM BR OVC020 07/04 A3025 RMK SC8 SLP250"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "FACT", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 21, "dewp_c": 10, "speci": false, "raw": "METAR FACT 041300Z 18017KT 9999 BKN035 21/10 Q1020 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "LEMD", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 10, "dewp_c": 7, "speci": false, "raw": "METAR LEMD 041300Z 33003KT 290V020 9999 OVC024 10/07 Q1033 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "NZWN", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 17, "dewp_c": 15, "speci": false, "raw": "METAR NZWN 041300Z AUTO 35024G35KT 9999 BKN014/// 17/15 Q1014"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "RCSS", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 24, "dewp_c": 19, "speci": false, "raw": "METAR RCSS 041300Z 10007KT 9999 FEW025 SCT200 24/19 Q1016 NOSIG RMK A3003"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "RJTT", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR RJTT 041300Z 22011KT 9999 FEW020 14/10 Q1017 BECMG 27006KT"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "RKPK", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 12, "dewp_c": 7, "speci": false, "raw": "METAR RKPK 041300Z 22006KT CAVOK 12/07 Q1020"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "RKSI", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 5, "dewp_c": 4, "speci": false, "raw": "METAR RKSI 041300Z 03003KT 9999 SCT035 05/04 Q1021 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "RPLL", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 27, "dewp_c": 24, "speci": false, "raw": "METAR RPLL 041300Z 09005KT 060V120 9999 FEW025 BKN100 27/24 Q1014 NOSIG RMK A2994"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "SAEZ", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 24, "dewp_c": 5, "speci": false, "raw": "METAR SAEZ 041300Z 30008KT CAVOK 24/05 Q1022 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "UUWW", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": -4, "dewp_c": -6, "speci": false, "raw": "METAR UUWW 041300Z 10003MPS 4100 BR OVC006 M04/M06 Q1020 R01/450535 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "WMKK", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 28, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 041300Z VRB02KT 9000 FEW017CB 28/26 Q1009 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "ZBAA", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 0, "dewp_c": -2, "speci": false, "raw": "METAR ZBAA 041300Z 00000MPS 8000 NSC M00/M02 Q1018 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "ZHHH", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 19, "dewp_c": 19, "speci": false, "raw": "METAR ZHHH 041300Z 09005MPS 4500 BR NSC 19/19 Q1008 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "ZSPD", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 17, "dewp_c": 15, "speci": false, "raw": "METAR ZSPD 041300Z 18003MPS CAVOK 17/15 Q1016 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "ZUCK", "obs_utc": "2026-12-04T13:00:00Z", "temp_c": 14, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 041300Z 20003MPS 2800 BR NSC 14/13 Q1003 NOSIG"}
+{"ts_utc": "2026-12-04T13:13:03Z", "station": "KORD", "obs_utc": "2026-12-04T13:08:00Z", "temp_c": 10, "dewp_c": 9.4, "speci": true, "raw": "SPECI KORD 041308Z 13009KT 5SM -RA BR OVC005 10/09 A2985 RMK AO2 P0001 T01000094 $"}
