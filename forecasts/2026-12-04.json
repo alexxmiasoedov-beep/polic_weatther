@@ -135,6 +135,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "atlanta": {
+   "bucket": "66-67°F",
+   "prob_pct": 62.0,
+   "last": 62.0,
+   "bid": 32.0,
+   "ask": 65.0,
+   "consensus": 71.0,
+   "fact": "KATL 20Z (15:00 local) 17.8°C=64.0°F hourly max, rising (62.1→62.1→64.0) in warm saturated air (Td 17.2) after fog/+TSRA; clouds lifting (3SM BR, SCT004); 66 needs 18.9°C (+1.1°C); nocturnal 61",
+   "kalshi": "≤67 @84, 68-69 @19 (границы не бьются)",
+   "cut": "23:25 Минск",
+   "bet": null,
+   "note": "лидер PM; NWS 71 — тёплая адвекция, вечерний прогрев возможен (урок ATL 29.11: не фейдить); 64-65 (31) = холодная сторона, если 64.0 останется максимумом часовых; правило: лидер",
+   "ts_utc": "2026-12-04T20:26:09Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
