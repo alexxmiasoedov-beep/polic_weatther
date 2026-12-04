@@ -152,6 +152,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "austin": {
+   "bucket": "82-83°F",
+   "prob_pct": 95.0,
+   "last": 95.0,
+   "bid": 84.0,
+   "ask": 95.0,
+   "consensus": 82.0,
+   "fact": "KAUS 21Z (15:00 local) 28.3°C=82.9°F, rising 1°F/h (79→81→82.9); 5-min 28°C steady; Td 12.8; 84 needs 28.9°C (+0.6°C); morning low 52",
+   "kalshi": "82-83 @76, 84-85 @14",
+   "cut": "00:25 Минск",
+   "bet": null,
+   "note": "лидер PM = NWS 82 = Kalshi; станция ещё греется — 84-85 (6) при +0.6°C на 16:00 местного; правило вверх отключено → лидер",
+   "ts_utc": "2026-12-04T21:26:12Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
