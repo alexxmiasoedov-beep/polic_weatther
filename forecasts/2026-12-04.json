@@ -1,0 +1,55 @@
+{
+ "picks": {
+  "singapore": {
+   "bucket": "33°C",
+   "prob_pct": 47.0,
+   "last": 47.0,
+   "bid": 37.0,
+   "ask": 49.0,
+   "consensus": 31.4,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM по last (32°C last 41, bid 45 > 37); консенсус 31,4 холоднее, но SIN четыре дня подряд на градус теплее моделей; факта нет — лидер по правилу",
+   "ts_utc": "2026-12-04T01:06:07Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "tel-aviv": {
+   "bucket": "17°C",
+   "prob_pct": 38.0,
+   "last": 38.0,
+   "bid": 35.0,
+   "ask": 38.0,
+   "consensus": 14.75,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM; 16°C 26, 18°C 21; консенсус 14,75 — калибровка TLV сбита тёплой неделей, не сигнал",
+   "ts_utc": "2026-12-04T01:06:07Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "kuala-lumpur": {
+   "bucket": "33°C",
+   "prob_pct": 52.0,
+   "last": 52.0,
+   "bid": 51.0,
+   "ask": 60.0,
+   "consensus": 31.45,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM; консенсус 31,45 холоднее на 1–2 — один сигнал без факта; 32°C 29, 34°C 24",
+   "ts_utc": "2026-12-04T01:06:07Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  }
+ }
+}
