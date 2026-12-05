@@ -1383,3 +1383,5 @@
 {"ts_utc": "2026-12-05T20:10:35Z", "station": "CYYZ", "obs_utc": "2026-12-05T20:00:00Z", "temp_c": 6, "dewp_c": 3, "speci": false, "raw": "METAR CYYZ 052000Z 36017KT 15SM BKN013 06/03 A3012 RMK SC7 SLP205"}
 {"ts_utc": "2026-12-05T20:10:35Z", "station": "RCSS", "obs_utc": "2026-12-05T20:00:00Z", "temp_c": 22, "dewp_c": 20, "speci": false, "raw": "METAR RCSS 052000Z 10002KT 9999 FEW020 BKN120 22/20 Q1012 NOSIG RMK A2991"}
 {"ts_utc": "2026-12-05T20:10:35Z", "station": "WMKK", "obs_utc": "2026-12-05T20:00:00Z", "temp_c": 26, "dewp_c": 24, "speci": false, "raw": "METAR WMKK 052000Z 00000KT 9000 FEW010 FEW017CB 26/24 Q1008 NOSIG"}
+{"ts_utc": "2026-12-05T20:19:50Z", "station": "KSEA", "obs_utc": "2026-12-05T20:16:00Z", "temp_c": 9.4, "dewp_c": 5.6, "speci": true, "raw": "SPECI KSEA 052016Z 14006KT 10SM SCT017 SCT030 BKN250 09/06 A3034 RMK AO2 T00940056"}
+{"ts_utc": "2026-12-05T20:19:50Z", "station": "MMMX", "obs_utc": "2026-12-05T20:18:00Z", "temp_c": 23, "dewp_c": 2, "speci": true, "raw": "SPECI MMMX 052018Z 08010G20KT 12SM SKC 23/02 A3023 NOSIG RMK ISOL CU"}
