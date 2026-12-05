@@ -152,6 +152,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "austin": {
+   "bucket": "84-85°F",
+   "prob_pct": 98.1,
+   "last": 98.1,
+   "bid": 97.3,
+   "ask": 98.1,
+   "consensus": 86.0,
+   "fact": "KAUS hourly max 28.9°C=84.0°F at 19Z (13:00 local); 20Z & 21Z 28.3°C=82.9 (two hourly down — cooling); 5-min 28–29°C; 86 needs 30.0°C",
+   "kalshi": "83-84 @93 (офсет)",
+   "cut": "00:25 Минск",
+   "bet": null,
+   "note": "лидер PM = часовой максимум = Kalshi; NWS 86 бюст вверх; два часовых отсчёта вниз — пик пройден; рынок решён",
+   "ts_utc": "2026-12-05T21:26:09Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
