@@ -118,6 +118,23 @@
    "winner": null,
    "hit": null,
    "pnl_pick": null
+  },
+  "san-francisco": {
+   "bucket": "58-59°F",
+   "prob_pct": 50.0,
+   "last": 50.0,
+   "bid": 48.0,
+   "ask": 55.0,
+   "consensus": 58.3,
+   "fact": "KSFO 20Z 12.8°C=55.0°F at 12:00 local, rising ~1°F/h (51→52→54→55) after cold morning 43; clear, calm, Td 8; 58 needs 14.4°C (+1.6°C)",
+   "kalshi": "58-59 @59, 60-61 @39",
+   "cut": "23:07 Минск",
+   "bet": null,
+   "note": "лидер PM = консенсус 58,3 = NWS 59 = Kalshi; станции нужно +1.6°C за 2–3 ч в ясный день — реально; 56-57 (18) холодная сторона, 60-61 (31) — правило вверх отключено",
+   "ts_utc": "2026-12-05T20:06:04Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
   }
  },
  "top10": {
