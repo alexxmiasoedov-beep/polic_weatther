@@ -1342,3 +1342,4 @@
 {"ts_utc": "2026-12-05T19:42:49Z", "station": "KBKF", "obs_utc": "2026-12-05T19:34:00Z", "temp_c": 2, "dewp_c": 1, "speci": true, "raw": "SPECI KBKF 051934Z 32007KT 1/2SM R32/3500V5500FT FG OVC002 02/01 A2985 RMK AO2A SLP106"}
 {"ts_utc": "2026-12-05T19:42:49Z", "station": "KAUS", "obs_utc": "2026-12-05T19:39:00Z", "temp_c": 28.3, "dewp_c": 20.6, "speci": true, "raw": "SPECI KAUS 051939Z 17016G28KT 10SM SCT033 SCT070 28/21 A2982 RMK AO2 PK WND 17028/1938 T02830206"}
 {"ts_utc": "2026-12-05T19:42:49Z", "station": "KORD", "obs_utc": "2026-12-05T19:39:00Z", "temp_c": 10, "dewp_c": 8.9, "speci": true, "raw": "SPECI KORD 051939Z 33003KT 5SM BR OVC004 10/09 A3002 RMK AO2 DZE1859 CIG 003V005 P0000 T01000089 $"}
+{"ts_utc": "2026-12-05T19:52:03Z", "station": "EFHK", "obs_utc": "2026-12-05T20:00:00Z", "temp_c": 4, "dewp_c": 3, "speci": false, "raw": "METAR EFHK 051950Z 23012KT 9999 FEW008 BKN010 04/03 Q1026 NOSIG"}
