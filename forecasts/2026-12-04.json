@@ -64,9 +64,9 @@
    "bet": null,
    "note": "лидер PM = станция = NBM 84,5 = NWS 85; 86-87 (9) при +1.1°C — правило вверх отключено",
    "ts_utc": "2026-12-04T17:05:24Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "84-85°F",
+   "hit": true,
+   "pnl_pick": 0.099
   },
   "houston": {
    "bucket": "82-83°F",
@@ -81,9 +81,9 @@
    "bet": null,
    "note": "лидер по last 82-83 (44), но стакан за 84-85 (bid 68 vs 12) и Kalshi тоже; модели холоднее: NBM 80,9 / NWS 82 / консенсус 81,4; факт часовой 82.9 в 82-83 → холодная сторона по правилу; риск 84-85 высокий (станция ещё греется)",
    "ts_utc": "2026-12-04T19:05:47Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "86-87°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "dallas": {
    "bucket": "74-75°F",
@@ -98,9 +98,9 @@
    "bet": null,
    "note": "лидер PM = NBM 74,2 = NWS 74; 76-77 (26) при продолжении прогрева, 72-73 (18) если встанет",
    "ts_utc": "2026-12-04T19:05:48Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "74-75°F",
+   "hit": true,
+   "pnl_pick": 0.429
   },
   "los-angeles": {
    "bucket": "64-65°F",
@@ -115,9 +115,9 @@
    "bet": null,
    "note": "лидер PM = NBM 64,7 = NWS 65 = Kalshi; 66-67 (34) при сухом оффшоре возможно; нужно +1.1°C до 64",
    "ts_utc": "2026-12-04T19:05:47Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "64-65°F",
+   "hit": true,
+   "pnl_pick": 0.613
   },
   "san-francisco": {
    "bucket": "58-59°F",
@@ -132,9 +132,9 @@
    "bet": null,
    "note": "лидер PM = консенсус 58,2 = NWS 59 = станция (59.0 в корзине); 60-61 (29) при +0.6°C — правило вверх отключено",
    "ts_utc": "2026-12-04T20:06:06Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "58-59°F",
+   "hit": true,
+   "pnl_pick": 0.587
   },
   "atlanta": {
    "bucket": "66-67°F",
@@ -166,9 +166,9 @@
    "bet": null,
    "note": "лидер PM = NWS 82 = Kalshi; станция ещё греется — 84-85 (6) при +0.6°C на 16:00 местного; правило вверх отключено → лидер",
    "ts_utc": "2026-12-04T21:26:12Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "82-83°F",
+   "hit": true,
+   "pnl_pick": 0.053
   }
  },
  "top10": {
@@ -178,9 +178,9 @@
    "ask": 55.0,
    "ts_utc": "2026-12-04T04:56:42Z",
    "hte": 18.1,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "0°C",
+   "hit": false,
+   "pnl": -1.0
   },
   "busan": {
    "strategy": "lead:40-60@12",
