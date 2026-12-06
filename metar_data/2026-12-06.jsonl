@@ -1551,3 +1551,4 @@
 {"ts_utc": "2026-12-06T20:25:54Z", "station": "LLBG", "obs_utc": "2026-12-06T20:20:00Z", "temp_c": 14, "dewp_c": 12, "speci": false, "raw": "METAR LLBG 062020Z 16010KT 9999 -RA SCT025 BKN040 14/12 Q1016 RERA TEMPO 5000 SHRA FEW020TCU BKN030"}
 {"ts_utc": "2026-12-06T20:25:54Z", "station": "LTAC", "obs_utc": "2026-12-06T20:20:00Z", "temp_c": -1, "dewp_c": -6, "speci": false, "raw": "METAR LTAC 062020Z 05010KT 9999 SCT040 BKN100 M01/M06 Q1018 NOSIG"}
 {"ts_utc": "2026-12-06T20:25:54Z", "station": "LTFM", "obs_utc": "2026-12-06T20:20:00Z", "temp_c": 2, "dewp_c": 0, "speci": false, "raw": "METAR LTFM 062020Z 01022KT 9999 -SHSN BKN012 FEW018TCU BKN022 02/00 Q1029 NOSIG"}
+{"ts_utc": "2026-12-06T20:28:57Z", "station": "EHAM", "obs_utc": "2026-12-06T20:25:00Z", "temp_c": 7, "dewp_c": 7, "speci": false, "raw": "METAR EHAM 062025Z 30002KT 1600 0500NW R18C/1900N R27/P2000N R18R/0650N R06/P2000U -DZ BCFG BR BKN001 BKN002 07/07 Q1041 NOSIG"}
