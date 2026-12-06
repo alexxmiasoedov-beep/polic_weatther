@@ -64,9 +64,9 @@
    "bet": null,
    "note": "лидер PM = NWS 85; 86-87 (35, растёт) — станция на верхнем краю корзины и ещё греется; правило вверх отключено → лидер, риск верха высокий",
    "ts_utc": "2026-12-05T17:06:15Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "84-85°F",
+   "hit": true,
+   "pnl_pick": 0.389
   },
   "houston": {
    "bucket": "80-81°F",
@@ -81,9 +81,9 @@
    "bet": null,
    "note": "лидер PM = NWS 81 = консенсус 80,2 = Kalshi; 82-83 (27) при +0.6°C — вчерашний HOU ушёл на 4°F выше среза, риск верха реальный; правило: лидер",
    "ts_utc": "2026-12-05T19:06:35Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "80-81°F",
+   "hit": true,
+   "pnl_pick": 0.429
   },
   "dallas": {
    "bucket": "80-81°F",
@@ -98,9 +98,9 @@
    "bet": null,
    "note": "лидер PM; NBM 75,8 / NWS 78 давно позади станции; 82-83 (34) очень вероятно при таком темпе — правило вверх отключено → лидер",
    "ts_utc": "2026-12-05T19:02:58Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "82-83°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "los-angeles": {
    "bucket": "66-67°F",
@@ -115,9 +115,9 @@
    "bet": null,
    "note": "лидер PM = консенсус 65,8 = NWS 66 = Kalshi; 68-69 (21) при сухом оффшоре; 64-65 (20) если встанет",
    "ts_utc": "2026-12-05T19:06:35Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "66-67°F",
+   "hit": true,
+   "pnl_pick": 0.408
   },
   "san-francisco": {
    "bucket": "58-59°F",
@@ -132,9 +132,9 @@
    "bet": null,
    "note": "лидер PM = консенсус 58,3 = NWS 59 = Kalshi; станции нужно +1.6°C за 2–3 ч в ясный день — реально; 56-57 (18) холодная сторона, 60-61 (31) — правило вверх отключено",
    "ts_utc": "2026-12-05T20:06:04Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "60-61°F",
+   "hit": false,
+   "pnl_pick": -1.0
   },
   "atlanta": {
    "bucket": "78-79°F",
@@ -149,9 +149,9 @@
    "bet": null,
    "note": "лидер PM = станция = Kalshi; NWS 75 бюст вниз (вчера 71 при факте 66-67?); 80-81 (8) при +1.1°C — плато и сухеющий воздух, маловероятно; рынок решён",
    "ts_utc": "2026-12-05T20:26:02Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "78-79°F",
+   "hit": true,
+   "pnl_pick": 0.01
   },
   "austin": {
    "bucket": "84-85°F",
@@ -166,9 +166,9 @@
    "bet": null,
    "note": "лидер PM = часовой максимум = Kalshi; NWS 86 бюст вверх; два часовых отсчёта вниз — пик пройден; рынок решён",
    "ts_utc": "2026-12-05T21:26:09Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "84-85°F",
+   "hit": true,
+   "pnl_pick": 0.019
   }
  },
  "top10": {
@@ -178,9 +178,9 @@
    "ask": 25.0,
    "ts_utc": "2026-12-04T22:59:04Z",
    "hte": 30.0,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "78-79°F",
+   "hit": false,
+   "pnl": -1.0
   },
   "busan": {
    "strategy": "lead:40-60@12",
@@ -196,6 +196,11 @@
    "winner": "22°C",
    "hit": true,
    "pnl": 2.333
+  },
+  "munich": {
+   "strategy": "lead:50-70@18",
+   "skip": true,
+   "winner": "-1°C"
   }
  }
 }
