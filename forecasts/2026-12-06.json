@@ -1,0 +1,55 @@
+{
+ "picks": {
+  "singapore": {
+   "bucket": "33°C",
+   "prob_pct": 63.0,
+   "last": 63.0,
+   "bid": 55.0,
+   "ask": 59.0,
+   "consensus": 31.5,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM среди живых корзин («37°C+» last 72 без bid/ask — мёртвая сделка); 32°C 41; консенсус 31,5 холоднее на 1–2 — один сигнал без факта",
+   "ts_utc": "2026-12-06T01:05:55Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "tel-aviv": {
+   "bucket": "15°C",
+   "prob_pct": 41.0,
+   "last": 41.0,
+   "bid": 38.0,
+   "ask": 42.0,
+   "consensus": 13.9,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM = холодная сторона спора с 16°C (34); консенсус 13,9 ещё холоднее (вчера он был прав)",
+   "ts_utc": "2026-12-06T01:05:55Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "kuala-lumpur": {
+   "bucket": "33°C",
+   "prob_pct": 55.0,
+   "last": 55.0,
+   "bid": 49.0,
+   "ask": 56.0,
+   "consensus": 31.7,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "лидер PM; консенсус 31,7 холоднее — один сигнал; 32°C 28, 34°C 22",
+   "ts_utc": "2026-12-06T01:05:55Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  }
+ }
+}
