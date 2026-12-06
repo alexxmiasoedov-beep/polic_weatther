@@ -842,3 +842,4 @@
 {"ts_utc": "2026-12-06T12:09:27Z", "station": "ZSPD", "obs_utc": "2026-12-06T12:00:00Z", "temp_c": 19, "dewp_c": 19, "speci": false, "raw": "METAR ZSPD 061200Z 06003MPS 020V090 5000 BR FEW030CB 19/19 Q1009 BECMG TL1230 36005MPS TS"}
 {"ts_utc": "2026-12-06T12:09:27Z", "station": "ZUCK", "obs_utc": "2026-12-06T12:00:00Z", "temp_c": 17, "dewp_c": 13, "speci": false, "raw": "METAR ZUCK 061200Z 28003MPS 250V320 6000 BKN043 17/13 Q1003 NOSIG"}
 {"ts_utc": "2026-12-06T12:09:27Z", "station": "KSEA", "obs_utc": "2026-12-06T12:04:00Z", "temp_c": 3.3, "dewp_c": 3.3, "speci": true, "raw": "SPECI KSEA 061204Z 18004KT 1/8SM R16L/0800VP6000FT FG VV001 03/03 A3025 RMK AO2 T00330033 $"}
+{"ts_utc": "2026-12-06T12:18:35Z", "station": "KSEA", "obs_utc": "2026-12-06T12:15:00Z", "temp_c": 3.9, "dewp_c": 3.9, "speci": true, "raw": "SPECI KSEA 061215Z 00000KT 1/8SM R16L/0800V1000FT FG VV001 04/04 A3025 RMK AO2 T00390039 $"}
