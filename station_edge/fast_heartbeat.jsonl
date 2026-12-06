@@ -29832,3 +29832,13 @@
 {"ts_utc": "2026-12-06T03:32:45Z", "iteration": 8, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.2}
 {"ts_utc": "2026-12-06T03:33:45Z", "iteration": 9, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
 {"ts_utc": "2026-12-06T03:34:53Z", "iteration": 10, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 9.3}
+{"ts_utc": "2026-12-06T03:35:01Z", "iteration": 1, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 3.6}
+{"ts_utc": "2026-12-06T03:35:59Z", "iteration": 2, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
+{"ts_utc": "2026-12-06T03:36:59Z", "iteration": 3, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
+{"ts_utc": "2026-12-06T03:37:59Z", "iteration": 4, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.4}
+{"ts_utc": "2026-12-06T03:38:59Z", "iteration": 5, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
+{"ts_utc": "2026-12-06T03:39:59Z", "iteration": 6, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.3}
+{"ts_utc": "2026-12-06T03:41:00Z", "iteration": 7, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 2.1}
+{"ts_utc": "2026-12-06T03:41:59Z", "iteration": 8, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-06T03:42:59Z", "iteration": 9, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.1}
+{"ts_utc": "2026-12-06T03:43:59Z", "iteration": 10, "active": ["busan", "seoul", "tokyo", "wellington"], "metar_stations": 4, "iter_seconds": 1.4}
