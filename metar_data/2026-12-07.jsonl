@@ -1300,3 +1300,5 @@
 {"ts_utc": "2026-12-07T19:05:07Z", "station": "UUWW", "obs_utc": "2026-12-07T19:00:00Z", "temp_c": -1, "dewp_c": -2, "speci": false, "raw": "METAR UUWW 071900Z 27004MPS 9999 -SHSN SCT013 BKN023CB M01/M02 Q1017 R24/510340 NOSIG"}
 {"ts_utc": "2026-12-07T19:05:07Z", "station": "VHHH", "obs_utc": "2026-12-07T19:00:00Z", "temp_c": 26, "dewp_c": 24, "speci": false, "raw": "METAR VHHH 071900Z 11006KT 070V180 9999 4200W RA FEW010 SCT020 26/24 Q1011 RERA TEMPO 3000 RA"}
 {"ts_utc": "2026-12-07T19:05:07Z", "station": "WSSS", "obs_utc": "2026-12-07T19:00:00Z", "temp_c": 28, "dewp_c": 26, "speci": false, "raw": "METAR WSSS 071900Z 33003KT 9999 FEW018 BKN300 28/26 Q1009 NOSIG"}
+{"ts_utc": "2026-12-07T19:05:48Z", "station": "FACT", "obs_utc": "2026-12-07T19:00:00Z", "temp_c": 19, "dewp_c": 16, "speci": false, "raw": "METAR FACT 071900Z 22014KT CAVOK 19/16 Q1012 NOSIG"}
+{"ts_utc": "2026-12-07T19:05:48Z", "station": "RJTT", "obs_utc": "2026-12-07T19:00:00Z", "temp_c": 13, "dewp_c": 12, "speci": false, "raw": "METAR RJTT 071900Z 04003KT 350V080 6000 -SHRA FEW004 SCT015 BKN030 13/12 Q1005 TEMPO 4000 -SHRA BR FEW003 BKN005"}
