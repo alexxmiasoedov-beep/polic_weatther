@@ -13,9 +13,9 @@
    "bet": null,
    "note": "Пилот. Лидер PM 33 @69 (вырос с 66), 32 @28. Консенсус 32.5 — на границе, UKMO 33.4. Вчера 33 проиграл 32 — риск повторения, но сигнал один, берём лидера.",
    "ts_utc": "2026-12-07T01:06:54Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "33°C",
+   "hit": true,
+   "pnl_pick": 0.449
   },
   "tel-aviv": {
    "bucket": "17°C",
@@ -30,9 +30,9 @@
    "bet": null,
    "note": "Пилот. Ночной максимум уже 17°C — консенсус моделей 14.8 на день не актуален, факт станции решает. Лидер 17 @83, риск 18 (ask 21) при дневном прогреве.",
    "ts_utc": "2026-12-07T01:06:54Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "17°C",
+   "hit": true,
+   "pnl_pick": 0.205
   },
   "kuala-lumpur": {
    "bucket": "33°C",
@@ -47,10 +47,51 @@
    "bet": null,
    "note": "Пилот. Спор 34 @45 против 33 @43 — практически равные сигналы рынка; консенсус моделей 32.0 (UKMO 33.1) тянет вниз — при равных сигналах берём холодную сторону 33. Вчера модели занизили на 1° (факт 34) — риск 34.",
    "ts_utc": "2026-12-07T01:06:54Z",
-   "winner": null,
-   "hit": null,
-   "pnl_pick": null
+   "winner": "34°C",
+   "hit": false,
+   "pnl_pick": -1.0
   }
  },
- "top10": {}
+ "top10": {
+  "atlanta": {
+   "strategy": "down@30",
+   "bucket": "66-67°F",
+   "ask": 30.0,
+   "ts_utc": "2026-12-06T22:56:39Z",
+   "hte": 30.1,
+   "winner": null,
+   "hit": null,
+   "pnl": null
+  },
+  "munich": {
+   "strategy": "lead:50-70@18",
+   "bucket": "-2°C",
+   "ask": 53.0,
+   "ts_utc": "2026-12-07T05:04:39Z",
+   "hte": 17.9,
+   "winner": null,
+   "hit": null,
+   "pnl": null
+  },
+  "busan": {
+   "strategy": "lead:40-60@12",
+   "bucket": "17°C",
+   "ask": 48.0,
+   "ts_utc": "2026-12-07T02:55:59Z",
+   "hte": 12.1,
+   "winner": "17°C",
+   "hit": true,
+   "pnl": 1.083
+  },
+  "cape-town": {
+   "strategy": "tail@24",
+   "bucket": "31°C",
+   "ask": 30.0,
+   "ts_utc": "2026-12-06T22:00:27Z",
+   "hte": 24.0,
+   "winner": "29°C",
+   "hit": false,
+   "pnl": -1.0
+  }
+ }
 }
