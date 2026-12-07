@@ -31558,3 +31558,13 @@
 {"ts_utc": "2026-12-07T08:53:23Z", "iteration": 8, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.8}
 {"ts_utc": "2026-12-07T08:54:27Z", "iteration": 9, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 7.5}
 {"ts_utc": "2026-12-07T08:55:31Z", "iteration": 10, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 10.7}
+{"ts_utc": "2026-12-07T08:55:38Z", "iteration": 1, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.2}
+{"ts_utc": "2026-12-07T08:56:38Z", "iteration": 2, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.3}
+{"ts_utc": "2026-12-07T08:57:38Z", "iteration": 3, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.2}
+{"ts_utc": "2026-12-07T08:58:38Z", "iteration": 4, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.4}
+{"ts_utc": "2026-12-07T08:59:38Z", "iteration": 5, "active": ["beijing", "chongqing", "kuala-lumpur", "manila", "shanghai", "singapore", "taipei", "wuhan"], "metar_stations": 8, "iter_seconds": 2.4}
+{"ts_utc": "2026-12-07T09:00:37Z", "iteration": 6, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 0, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-07T09:01:41Z", "iteration": 7, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 5.5}
+{"ts_utc": "2026-12-07T09:02:43Z", "iteration": 8, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 7.0}
+{"ts_utc": "2026-12-07T09:03:37Z", "iteration": 9, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 0, "iter_seconds": 0.8}
+{"ts_utc": "2026-12-07T09:04:37Z", "iteration": 10, "active": ["ankara", "istanbul", "moscow"], "metar_stations": 3, "iter_seconds": 1.0}
