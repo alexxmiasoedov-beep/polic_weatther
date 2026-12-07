@@ -250,3 +250,6 @@
 {"ts_utc": "2026-12-07T03:14:41Z", "station": "WMKK", "obs_utc": "2026-12-07T03:00:00Z", "temp_c": 32, "dewp_c": 26, "speci": false, "raw": "METAR WMKK 070300Z VRB01KT 9999 FEW018 32/26 Q1010 NOSIG"}
 {"ts_utc": "2026-12-07T03:14:41Z", "station": "ZHHH", "obs_utc": "2026-12-07T03:00:00Z", "temp_c": 7, "dewp_c": 5, "speci": false, "raw": "METAR ZHHH 070300Z 02004MPS 320V040 9999 SCT015 OVC040 07/05 Q1018 NOSIG"}
 {"ts_utc": "2026-12-07T03:14:41Z", "station": "ZUCK", "obs_utc": "2026-12-07T03:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR ZUCK 070300Z 29004MPS 260V320 9999 FEW026 OVC050 14/10 Q1012 NOSIG"}
+{"ts_utc": "2026-12-07T03:23:46Z", "station": "EDDM", "obs_utc": "2026-12-07T03:20:00Z", "temp_c": -4, "dewp_c": -4, "speci": false, "raw": "METAR EDDM 070320Z AUTO 24001KT 0700 0600 R08L/0800N R08R/0900N FZFG OVC002 M04/M04 Q1038 TEMPO 1000 BR OVC001"}
+{"ts_utc": "2026-12-07T03:23:46Z", "station": "EFHK", "obs_utc": "2026-12-07T03:20:00Z", "temp_c": 2, "dewp_c": 1, "speci": false, "raw": "METAR EFHK 070320Z 27008KT 9999 FEW022 02/01 Q1025 NOSIG"}
+{"ts_utc": "2026-12-07T03:23:46Z", "station": "LLBG", "obs_utc": "2026-12-07T03:20:00Z", "temp_c": 16, "dewp_c": 9, "speci": false, "raw": "METAR LLBG 070320Z 22008KT 9999 FEW040 SCT050 16/09 Q1016 TEMPO 7000 RA"}
