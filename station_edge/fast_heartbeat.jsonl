@@ -32048,3 +32048,13 @@
 {"ts_utc": "2026-12-07T16:33:36Z", "iteration": 8, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 0.9}
 {"ts_utc": "2026-12-07T16:34:37Z", "iteration": 9, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.4}
 {"ts_utc": "2026-12-07T16:35:36Z", "iteration": 10, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 0, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-07T16:35:51Z", "iteration": 1, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 4.6}
+{"ts_utc": "2026-12-07T16:36:56Z", "iteration": 2, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 10.0}
+{"ts_utc": "2026-12-07T16:37:58Z", "iteration": 3, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 12.0}
+{"ts_utc": "2026-12-07T16:38:47Z", "iteration": 4, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-07T16:39:47Z", "iteration": 5, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.2}
+{"ts_utc": "2026-12-07T16:40:47Z", "iteration": 6, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.0}
+{"ts_utc": "2026-12-07T16:41:47Z", "iteration": 7, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 0.9}
+{"ts_utc": "2026-12-07T16:42:47Z", "iteration": 8, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 1.1}
+{"ts_utc": "2026-12-07T16:43:55Z", "iteration": 9, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 8.9}
+{"ts_utc": "2026-12-07T16:44:51Z", "iteration": 10, "active": ["buenos-aires", "london", "sao-paulo"], "metar_stations": 3, "iter_seconds": 5.2}
