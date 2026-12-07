@@ -381,3 +381,5 @@
 {"ts_utc": "2026-12-07T05:13:47Z", "station": "ZHHH", "obs_utc": "2026-12-07T05:00:00Z", "temp_c": 6, "dewp_c": 6, "speci": false, "raw": "METAR ZHHH 070500Z 02003MPS 340V060 9999 SCT015 OVC033 06/06 Q1017 NOSIG"}
 {"ts_utc": "2026-12-07T05:13:47Z", "station": "ZSPD", "obs_utc": "2026-12-07T05:00:00Z", "temp_c": 20, "dewp_c": 17, "speci": false, "raw": "METAR ZSPD 070500Z 33008MPS 8000 BKN012 20/17 Q1010 BECMG TL0550 BKN008"}
 {"ts_utc": "2026-12-07T05:13:47Z", "station": "ZUCK", "obs_utc": "2026-12-07T05:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR ZUCK 070500Z 30005MPS 280V350 9999 FEW026 OVC050 14/10 Q1010 NOSIG"}
+{"ts_utc": "2026-12-07T05:23:11Z", "station": "EFHK", "obs_utc": "2026-12-07T05:20:00Z", "temp_c": 2, "dewp_c": 1, "speci": false, "raw": "METAR EFHK 070520Z 26008KT CAVOK 02/01 Q1023 NOSIG"}
+{"ts_utc": "2026-12-07T05:23:11Z", "station": "LLBG", "obs_utc": "2026-12-07T05:20:00Z", "temp_c": 15, "dewp_c": 8, "speci": false, "raw": "METAR LLBG 070520Z 18009KT 9999 FEW040 SCT050 15/08 Q1017 RERA TEMPO 7000 RA"}
