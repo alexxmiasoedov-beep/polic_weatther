@@ -273,3 +273,4 @@
 {"ts_utc": "2026-12-07T03:41:57Z", "station": "ZSPD", "obs_utc": "2026-12-07T03:30:00Z", "temp_c": 21, "dewp_c": 19, "speci": false, "raw": "METAR ZSPD 070330Z 31007MPS 5000 BR BKN009 21/19 Q1010 NOSIG"}
 {"ts_utc": "2026-12-07T03:41:57Z", "station": "UUWW", "obs_utc": "2026-12-07T03:36:00Z", "temp_c": -2, "dewp_c": -2, "speci": true, "raw": "SPECI UUWW 070336Z 28004MPS 9999 -SN SCT006 OVC025 M02/M02 Q1020 R19/520540 NOSIG"}
 {"ts_utc": "2026-12-07T03:41:57Z", "station": "CYYZ", "obs_utc": "2026-12-07T03:40:00Z", "temp_c": 11, "dewp_c": 10, "speci": true, "raw": "SPECI CYYZ 070340Z 17010KT 10SM -SHRA SCT012 OVC021 11/10 A2932 RMK SC3SC5 CVCTV CLD EMBD SLP935 DENSITY ALT 900FT"}
+{"ts_utc": "2026-12-07T03:51:04Z", "station": "KLGA", "obs_utc": "2026-12-07T03:46:00Z", "temp_c": 12, "dewp_c": 10, "speci": true, "raw": "SPECI KLGA 070346Z 13015G19KT 8SM -RA OVC012 12/10 A2992 RMK AO2 RAB01 P0005 $"}
