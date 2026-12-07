@@ -1384,3 +1384,5 @@
 {"ts_utc": "2026-12-07T20:25:37Z", "station": "LLBG", "obs_utc": "2026-12-07T20:20:00Z", "temp_c": 14, "dewp_c": 7, "speci": false, "raw": "METAR LLBG 072020Z 27014KT 9999 -RA SCT035 SCT050 14/07 Q1017 TEMPO 7000 RA FEW035TCU"}
 {"ts_utc": "2026-12-07T20:25:37Z", "station": "LTAC", "obs_utc": "2026-12-07T20:20:00Z", "temp_c": -5, "dewp_c": -10, "speci": false, "raw": "METAR LTAC 072020Z 33006KT 9999 SCT040 BKN100 M05/M10 Q1021 NOSIG"}
 {"ts_utc": "2026-12-07T20:25:37Z", "station": "LTFM", "obs_utc": "2026-12-07T20:20:00Z", "temp_c": 2, "dewp_c": -3, "speci": false, "raw": "METAR LTFM 072020Z 36011KT 9999 BKN032 02/M03 Q1031 NOSIG"}
+{"ts_utc": "2026-12-07T20:31:19Z", "station": "EHAM", "obs_utc": "2026-12-07T20:25:00Z", "temp_c": 6, "dewp_c": 5, "speci": false, "raw": "METAR EHAM 072025Z 20005KT 170V230 4500 BR FEW002 OVC003 06/05 Q1038 NOSIG"}
+{"ts_utc": "2026-12-07T20:31:19Z", "station": "WSSS", "obs_utc": "2026-12-07T20:30:00Z", "temp_c": 27, "dewp_c": 26, "speci": false, "raw": "METAR WSSS 072030Z 32003KT 9000 FEW018 BKN300 27/26 Q1008 NOSIG"}
