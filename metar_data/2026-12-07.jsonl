@@ -316,3 +316,4 @@
 {"ts_utc": "2026-12-07T04:09:26Z", "station": "ZSPD", "obs_utc": "2026-12-07T04:00:00Z", "temp_c": 21, "dewp_c": 18, "speci": false, "raw": "METAR ZSPD 070400Z 30006MPS 6000 BKN012 21/18 Q1010 BECMG TL0450 BKN015"}
 {"ts_utc": "2026-12-07T04:09:26Z", "station": "ZUCK", "obs_utc": "2026-12-07T04:00:00Z", "temp_c": 14, "dewp_c": 10, "speci": false, "raw": "METAR ZUCK 070400Z 31006MPS 9999 FEW026 OVC050 14/10 Q1011 NOSIG"}
 {"ts_utc": "2026-12-07T04:09:26Z", "station": "CYYZ", "obs_utc": "2026-12-07T04:03:00Z", "temp_c": 12, "dewp_c": 11, "speci": true, "raw": "SPECI CYYZ 070403Z 18013G22KT 4SM SHRA BR FEW010 OVC018 12/11 A2932 RMK SF2SC6 CVCTV CLD EMBD SLP932 DENSITY ALT 1000FT"}
+{"ts_utc": "2026-12-07T04:18:40Z", "station": "CYYZ", "obs_utc": "2026-12-07T04:13:00Z", "temp_c": 12, "dewp_c": 11, "speci": true, "raw": "SPECI CYYZ 070413Z 18016G23KT 10SM -SHRA FEW012 OVC019 12/11 A2930 RMK SF2SC6 CVCTV CLD EMBD PRESFR SLP928 DENSITY ALT 1100FT"}
