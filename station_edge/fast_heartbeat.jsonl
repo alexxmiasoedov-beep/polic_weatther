@@ -32585,3 +32585,13 @@
 {"ts_utc": "2026-12-08T01:02:32Z", "iteration": 8, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.6}
 {"ts_utc": "2026-12-08T01:03:32Z", "iteration": 9, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.6}
 {"ts_utc": "2026-12-08T01:04:32Z", "iteration": 10, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.5}
+{"ts_utc": "2026-12-08T01:16:15Z", "iteration": 1, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.4}
+{"ts_utc": "2026-12-08T01:17:15Z", "iteration": 2, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.4}
+{"ts_utc": "2026-12-08T01:18:15Z", "iteration": 3, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.3}
+{"ts_utc": "2026-12-08T01:19:15Z", "iteration": 4, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.5}
+{"ts_utc": "2026-12-08T01:20:17Z", "iteration": 5, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 2.1}
+{"ts_utc": "2026-12-08T01:21:15Z", "iteration": 6, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.4}
+{"ts_utc": "2026-12-08T01:22:18Z", "iteration": 7, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 3.4}
+{"ts_utc": "2026-12-08T01:23:16Z", "iteration": 8, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 1.4}
+{"ts_utc": "2026-12-08T01:24:15Z", "iteration": 9, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.5}
+{"ts_utc": "2026-12-08T01:25:15Z", "iteration": 10, "active": ["wellington"], "metar_stations": 1, "iter_seconds": 0.4}
