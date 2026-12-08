@@ -91,3 +91,9 @@
 {"ts_utc": "2026-12-08T01:04:33Z", "station": "SBGR", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 20, "dewp_c": 18, "speci": false, "raw": "METAR SBGR 080100Z 22006KT CAVOK 20/18 Q1015"}
 {"ts_utc": "2026-12-08T01:04:33Z", "station": "VHHH", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 27, "dewp_c": 24, "speci": false, "raw": "METAR VHHH 080100Z 14007KT 110V180 9999 -SHRA FEW006 SCT015 27/24 Q1013 NOSIG"}
 {"ts_utc": "2026-12-08T01:04:33Z", "station": "WSSS", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 29, "dewp_c": 26, "speci": false, "raw": "METAR WSSS 080100Z 01007KT 9999 FEW018 BKN300 29/26 Q1010 NOSIG"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "RJTT", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 16, "dewp_c": 13, "speci": false, "raw": "METAR RJTT 080100Z 23004KT 180V310 9999 FEW009 16/13 Q1004 NOSIG"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "RKPK", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 14, "dewp_c": 13, "speci": false, "raw": "METAR RKPK 080100Z 05003KT 4000 -DZ BR SCT005 OVC010 14/13 Q1014"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "RKSI", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 6, "dewp_c": 6, "speci": false, "raw": "METAR RKSI 080100Z 02010KT 8000 -RA SCT006 BKN025 OVC070 06/06 Q1016 NOSIG"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "UUWW", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": -1, "dewp_c": -2, "speci": false, "raw": "METAR UUWW 080100Z 22005MPS 9999 -SN SCT009 OVC020 M01/M02 Q1011 R24/550336 NOSIG"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "ZBAA", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": -2, "dewp_c": -12, "speci": false, "raw": "METAR ZBAA 080100Z 04004G09MPS 360V060 CAVOK M02/M12 Q1034 NOSIG"}
+{"ts_utc": "2026-12-08T01:05:58Z", "station": "ZSPD", "obs_utc": "2026-12-08T01:00:00Z", "temp_c": 10, "dewp_c": 9, "speci": false, "raw": "METAR ZSPD 080100Z 33008MPS 9999 BKN011 10/09 Q1021 BECMG TL0140 BKN015"}
