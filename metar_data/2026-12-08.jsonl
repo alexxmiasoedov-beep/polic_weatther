@@ -885,3 +885,5 @@
 {"ts_utc": "2026-12-08T13:12:43Z", "station": "UUWW", "obs_utc": "2026-12-08T13:05:00Z", "temp_c": -1, "dewp_c": -2, "speci": true, "raw": "SPECI UUWW 081305Z 21006MPS 5000 -SN OVC009 M01/M02 Q1001 R19/550336 TEMPO 1000 SHSN BKN016CB"}
 {"ts_utc": "2026-12-08T13:12:43Z", "station": "RKPK", "obs_utc": "2026-12-08T13:06:00Z", "temp_c": 11, "dewp_c": 8, "speci": true, "raw": "SPECI RKPK 081306Z 03012G22KT 9999 FEW005 SCT010 OVC040 11/08 Q1017 RMK CIG040"}
 {"ts_utc": "2026-12-08T13:12:43Z", "station": "UUWW", "obs_utc": "2026-12-08T13:07:00Z", "temp_c": -1, "dewp_c": -2, "speci": true, "raw": "SPECI UUWW 081307Z 21006MPS 2900 -SN OVC010 M01/M02 Q1001 R19/550336 TEMPO 1000 SHSN BKN016CB"}
+{"ts_utc": "2026-12-08T13:21:53Z", "station": "EFHK", "obs_utc": "2026-12-08T13:20:00Z", "temp_c": 0, "dewp_c": -2, "speci": false, "raw": "METAR EFHK 081320Z 31011KT 9999 -SHSN FEW020 SCT031 00/M02 Q1002 TEMPO 4000"}
+{"ts_utc": "2026-12-08T13:21:53Z", "station": "LLBG", "obs_utc": "2026-12-08T13:20:00Z", "temp_c": 14, "dewp_c": 2, "speci": false, "raw": "METAR LLBG 081320Z 32011KT 9999 SCT050 14/02 Q1020 NOSIG"}
