@@ -1097,3 +1097,8 @@
 {"ts_utc": "2026-12-08T16:44:07Z", "station": "WMKK", "obs_utc": "2026-12-08T16:30:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 081630Z VRB02KT 7000 FEW008 SCT030 26/25 Q1010 NOSIG"}
 {"ts_utc": "2026-12-08T16:44:07Z", "station": "ZBAA", "obs_utc": "2026-12-08T16:30:00Z", "temp_c": -6, "dewp_c": -9, "speci": false, "raw": "METAR ZBAA 081630Z 09002MPS CAVOK M06/M09 Q1034 NOSIG"}
 {"ts_utc": "2026-12-08T16:44:07Z", "station": "ZSPD", "obs_utc": "2026-12-08T16:30:00Z", "temp_c": 9, "dewp_c": 9, "speci": false, "raw": "METAR ZSPD 081630Z 33006MPS 7000 -RA BKN007 09/09 Q1023 NOSIG"}
+{"ts_utc": "2026-12-08T16:53:32Z", "station": "EDDM", "obs_utc": "2026-12-08T17:00:00Z", "temp_c": 0, "dewp_c": -1, "speci": false, "raw": "METAR EDDM 081650Z AUTO 26007KT 3500 -SN BR FEW005 BKN026 BKN032 00/M01 Q1031 RESN NOSIG"}
+{"ts_utc": "2026-12-08T16:53:32Z", "station": "EFHK", "obs_utc": "2026-12-08T17:00:00Z", "temp_c": 1, "dewp_c": -1, "speci": false, "raw": "METAR EFHK 081650Z 34013KT 9999 -SN FEW008 BKN013 BKN019 01/M01 Q1003 TEMPO BKN015"}
+{"ts_utc": "2026-12-08T16:53:32Z", "station": "KLGA", "obs_utc": "2026-12-08T17:00:00Z", "temp_c": 8.3, "dewp_c": -5, "speci": false, "raw": "METAR KLGA 081651Z 28010KT 10SM CLR 08/M05 A3017 RMK AO2 SLP215 T00831050"}
+{"ts_utc": "2026-12-08T16:53:32Z", "station": "KORD", "obs_utc": "2026-12-08T17:00:00Z", "temp_c": 5, "dewp_c": -1.7, "speci": false, "raw": "METAR KORD 081651Z 24010KT 10SM SCT250 05/M02 A3013 RMK AO2 SLP208 T00501017"}
+{"ts_utc": "2026-12-08T16:53:32Z", "station": "LLBG", "obs_utc": "2026-12-08T17:00:00Z", "temp_c": 12, "dewp_c": 4, "speci": false, "raw": "METAR LLBG 081650Z VRB03KT 9999 BKN050 12/04 Q1021 NOSIG"}
