@@ -556,3 +556,13 @@
 {"ts_utc": "2026-12-08T08:18:26Z", "station": "ZUCK", "obs_utc": "2026-12-08T08:00:00Z", "temp_c": 9, "dewp_c": 8, "speci": false, "raw": "METAR ZUCK 080800Z 28002MPS 240V310 6000 -RA FEW005 SCT009 OVC023 09/08 Q1017 NOSIG"}
 {"ts_utc": "2026-12-08T08:18:26Z", "station": "FACT", "obs_utc": "2026-12-08T08:02:00Z", "temp_c": 26, "dewp_c": 16, "speci": true, "raw": "SPECI FACT 080802Z 18015G26KT 140V220 CAVOK 26/16 Q1015 NOSIG"}
 {"ts_utc": "2026-12-08T08:18:26Z", "station": "UUWW", "obs_utc": "2026-12-08T08:13:00Z", "temp_c": 0, "dewp_c": -2, "speci": true, "raw": "SPECI UUWW 080813Z 23007MPS 9999 BKN010 M00/M02 Q1004 R24/550336 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "UUWW", "obs_utc": "2026-12-08T08:18:00Z", "temp_c": 0, "dewp_c": -2, "speci": true, "raw": "SPECI UUWW 080818Z 22007MPS 9999 BKN009 M00/M02 Q1004 R24/550336 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "KHOU", "obs_utc": "2026-12-08T08:19:00Z", "temp_c": 8.9, "dewp_c": 5.6, "speci": true, "raw": "SPECI KHOU 080819Z 34005KT 10SM FEW009 SCT021 09/06 A3024 RMK AO2 T00890056"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "EDDM", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": -3, "dewp_c": -4, "speci": false, "raw": "METAR EDDM 080820Z AUTO 27006KT 240V300 5000 BR OVC004 M03/M04 Q1033 BECMG OVC005"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "EFHK", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": -1, "dewp_c": -3, "speci": false, "raw": "METAR EFHK 080820Z 30011KT 9999 FEW011 M01/M03 Q1002 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "EGLC", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": 7, "dewp_c": 3, "speci": false, "raw": "METAR EGLC 080820Z AUTO 26005KT 9999 OVC021 07/03 Q1035"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "LIMC", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": -1, "dewp_c": -1, "speci": false, "raw": "METAR LIMC 080820Z 02005KT CAVOK M01/M01 Q1031 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "LLBG", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": 15, "dewp_c": 3, "speci": false, "raw": "METAR LLBG 080820Z 31017KT 9999 SCT050 15/03 Q1020 NOSIG RMK SCT060"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "LTAC", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": -2, "dewp_c": -6, "speci": false, "raw": "METAR LTAC 080820Z 29007KT 260V320 9999 SCT024 BKN100 M02/M06 Q1021 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "LTFM", "obs_utc": "2026-12-08T08:20:00Z", "temp_c": 1, "dewp_c": -4, "speci": false, "raw": "METAR LTFM 080820Z 28010G22KT 240V310 9999 -SHRASN BKN022 01/M04 Q1029 NOSIG"}
+{"ts_utc": "2026-12-08T08:27:40Z", "station": "EHAM", "obs_utc": "2026-12-08T08:25:00Z", "temp_c": 4, "dewp_c": 4, "speci": false, "raw": "METAR EHAM 080825Z 22010KT 3500 BR FEW004 BKN006 04/04 Q1033 TEMPO SCT006"}
