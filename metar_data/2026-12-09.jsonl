@@ -107,3 +107,10 @@
 {"ts_utc": "2026-12-09T01:06:02Z", "station": "RPLL", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 30, "dewp_c": 23, "speci": false, "raw": "METAR RPLL 090100Z 11007KT 070V140 9999 FEW025 30/23 Q1013 NOSIG RMK A2991"}
 {"ts_utc": "2026-12-09T01:06:02Z", "station": "SAEZ", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 22, "dewp_c": 18, "speci": false, "raw": "METAR SAEZ 090100Z 08008KT CAVOK 22/18 Q1010 NOSIG"}
 {"ts_utc": "2026-12-09T01:06:02Z", "station": "UUWW", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": -2, "dewp_c": -2, "speci": false, "raw": "METAR UUWW 090100Z 16004MPS 3300 -SN BKN005 OVC043 M02/M02 Q0999 R24/590530 NOSIG"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "CYYZ", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 5, "dewp_c": -1, "speci": false, "raw": "METAR CYYZ 090100Z 26011KT 15SM OVC034 05/M01 A3001 RMK SC8 SLP169"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "RCSS", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 25, "dewp_c": 21, "speci": false, "raw": "METAR RCSS 090100Z 10012KT 9999 FEW012 SCT040 BKN220 25/21 Q1016 NOSIG RMK A3002"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "WMKK", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 090100Z VRB02KT 9000 FEW010 27/25 Q1009 NOSIG"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "ZBAA", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": -5, "dewp_c": -13, "speci": false, "raw": "METAR ZBAA 090100Z VRB01MPS CAVOK M05/M13 Q1033 NOSIG"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "ZHHH", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 3, "dewp_c": 2, "speci": false, "raw": "METAR ZHHH 090100Z 36003MPS 320V060 7000 -RA SCT015 OVC040 03/02 Q1028 NOSIG"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "ZSPD", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 9, "dewp_c": 7, "speci": false, "raw": "METAR ZSPD 090100Z 34007MPS 9999 SCT016 09/07 Q1025 NOSIG"}
+{"ts_utc": "2026-12-09T01:12:27Z", "station": "ZUCK", "obs_utc": "2026-12-09T01:00:00Z", "temp_c": 8, "dewp_c": 8, "speci": false, "raw": "METAR ZUCK 090100Z 30002MPS 7000 FEW004 SCT010 OVC026 08/08 Q1023 NOSIG"}
