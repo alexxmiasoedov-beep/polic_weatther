@@ -41,6 +41,7 @@ ASK_LO, ASK_HI = 1, 85
 SLIP = 1.0
 SIZE = 1.0
 # ---- денежная симуляция (решение владельца 19.11: «нужна симуляция, отработает ли на реальных деньгах»)
+STOPPED = "2026-12-09"   # решение владельца 09.12 (reports/2026-12-09-data-review.md): правила A и B остановлены, новых записей нет
 SIM_BANKROLL = 1000.0   # виртуальный банк, $
 SIM_STAKE = 50.0        # ставка на сигнал, $ (5 % банка)
 SIM_CAP = 5.0           # лимит цены: ask сигнала + 5¢ — выше не покупаем
@@ -185,6 +186,8 @@ def signal_for(slug, info, now, b, ts, obs=None):
                 t_of_max_local=t_of_max.strftime("%H:%M"), lag_min=round((now - obs[i][0]).total_seconds() / 60), unit=info["unit"])
 
 def scan():
+    if STOPPED:
+        print(f"station_edge: правила A и B остановлены {STOPPED} (решение владельца) — сканер не работает"); return []
     now = datetime.now(timezone.utc)
     have = {(e["slug"], e["d"]) for e in load_journal() if e.get("type") == "entry" and e.get("rule", "station") == "station"}
     new = []
@@ -639,6 +642,8 @@ def shadow_us_stats():
 def fast(seconds):
     """Минутный опрос в окне 12:00–16:59 местного: METAR с API + цены Gamma; сигнал по
     тому же замороженному правилу, запись сразу (src=fast) с глубиной стакана CLOB."""
+    if STOPPED:
+        __import__("time").sleep(max(0, int(seconds))); return   # 09.12: правила остановлены, цикл Actions просто ждёт следующий тик
     t_end = datetime.now(timezone.utc) + timedelta(seconds=int(seconds))
     U = universe(); n_iter = 0
     while datetime.now(timezone.utc) < t_end:

@@ -178,9 +178,9 @@
    "ask": 42.0,
    "ts_utc": "2026-12-07T23:03:21Z",
    "hte": 29.9,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "62-63°F",
+   "hit": false,
+   "pnl": -1.0
   },
   "munich": {
    "strategy": "lead:50-70@18",
@@ -188,9 +188,9 @@
    "ask": 58.0,
    "ts_utc": "2026-12-08T04:55:47Z",
    "hte": 18.1,
-   "winner": null,
-   "hit": null,
-   "pnl": null
+   "winner": "0°C",
+   "hit": false,
+   "pnl": -1.0
   },
   "busan": {
    "strategy": "lead:40-60@12",

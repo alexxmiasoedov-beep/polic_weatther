@@ -62,9 +62,7 @@ jobs:
               echo "WARN: pull failed, reset to origin/main"
             fi
             timeout 480 python collector.py || echo "WARN: collector rc=$?"
-            # 09.11: бумажный журнал «станция выше лидера» (station_edge.py) —
-            # сигнал по свежим METAR и ценам сразу после сбора, резолв закрытых
-            timeout 120 python station_edge.py --scan --resolve || echo "WARN: station_edge rc=$?"
+            # 09.12: журнал станции (правила A и B) остановлен решением владельца — station_edge.py в цикле не запускается
             # 09.12: «ВЕРХ США» (upside.py) — NO на корзину над лидером в полночь местного, симуляция по стакану CLOB
             timeout 120 python upside.py --scan --resolve || echo "WARN: upside rc=$?"
             git add data/ pilot_data/ observe_data/ metar_data/ observe_cities.json station_edge/ upside/ 2>/dev/null || git add data/ pilot_data/ observe_data/ metar_data/ observe_cities.json station_edge/
@@ -95,6 +93,6 @@ jobs:
             fi
             # ждём до следующей 10-минутной отметки от начала итерации
             SLEEP=$((600 - (NOW - TICK)))
-            # 16.11: вместо сна — минутный контур станции (METAR + Gamma + стакан CLOB)
-            [ $SLEEP -gt 0 ] && (timeout $((SLEEP + 10)) python station_edge.py --fast $SLEEP || echo "WARN: fast rc=$?")
+            # 09.12: минутный контур станции остановлен вместе с правилами A и B — просто ждём
+            [ $SLEEP -gt 0 ] && sleep $SLEEP
           done

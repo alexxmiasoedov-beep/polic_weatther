@@ -52,5 +52,31 @@
    "pnl_pick": null
   }
  },
- "top10": {}
+ "top10": {
+  "atlanta": {
+   "strategy": "down@30",
+   "bucket": "52-53°F",
+   "ask": 23.0,
+   "ts_utc": "2026-12-08T22:59:43Z",
+   "hte": 30.0,
+   "winner": null,
+   "hit": null,
+   "pnl": null
+  },
+  "busan": {
+   "strategy": "lead:40-60@12",
+   "skip": true,
+   "winner": "12°C"
+  },
+  "cape-town": {
+   "strategy": "tail@24",
+   "bucket": "33°C",
+   "ask": 19.0,
+   "ts_utc": "2026-12-08T22:03:33Z",
+   "hte": 23.9,
+   "winner": null,
+   "hit": null,
+   "pnl": null
+  }
+ }
 }

@@ -21,6 +21,7 @@ import strategy_lab as L
 
 ROOT = Path(__file__).parent
 START = "2026-11-01"   # ревизия 01.11: перезапуск с нуля на 4 парах; v1 (30.09–31.10): 64/135 +26.95
+STOP = "2026-12-09"    # решение владельца 09.12: ТОП-4 остановлен — новых входов нет, открытые до 09.12 дорезолвятся
 CAND = json.load(open(ROOT / "calibration" / "strategy_candidates.json", encoding="utf-8"))["candidates"]
 
 
@@ -73,7 +74,7 @@ def load_forecast(d):
 
 def update(today):
     S = L.load()
-    dates = sorted({d for (_, d) in S if START <= d <= today})
+    dates = sorted({d for (_, d) in S if START <= d <= min(today, STOP)})
     log = []
     for d in dates:
         f, p = load_forecast(d); top = f.setdefault("top10", {}); changed = False
