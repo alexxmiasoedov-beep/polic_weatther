@@ -950,3 +950,10 @@
 {"ts_utc": "2026-12-10T14:15:25Z", "station": "WMKK", "obs_utc": "2026-12-10T14:00:00Z", "temp_c": 27, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 101400Z VRB01KT 9000 FEW010 27/25 Q1009 NOSIG"}
 {"ts_utc": "2026-12-10T14:15:25Z", "station": "ZHHH", "obs_utc": "2026-12-10T14:00:00Z", "temp_c": 7, "dewp_c": 0, "speci": false, "raw": "METAR ZHHH 101400Z VRB01MPS CAVOK 07/M00 Q1027 NOSIG"}
 {"ts_utc": "2026-12-10T14:15:25Z", "station": "ZUCK", "obs_utc": "2026-12-10T14:00:00Z", "temp_c": 9, "dewp_c": 9, "speci": false, "raw": "METAR ZUCK 101400Z 36003MPS CAVOK 09/09 Q1023 NOSIG"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "EDDM", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 7, "dewp_c": 6, "speci": false, "raw": "METAR EDDM 101420Z AUTO 25017KT 9999 -RA OVC015 07/06 Q1009 BECMG 25015G25KT"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "EFHK", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": -1, "dewp_c": -5, "speci": false, "raw": "METAR EFHK 101420Z 13016KT 9999 BKN017 M01/M05 Q0995 NOSIG"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "EGLC", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 12, "dewp_c": 8, "speci": false, "raw": "METAR EGLC 101420Z AUTO 27012KT 9999 FEW028 BKN046 12/08 Q1010 RERA"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "LIMC", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 9, "dewp_c": 3, "speci": false, "raw": "METAR LIMC 101420Z 12005KT CAVOK 09/03 Q1012 NOSIG"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "LLBG", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 14, "dewp_c": 9, "speci": false, "raw": "METAR LLBG 101420Z 18007KT 9999 FEW048 14/09 Q1023 NOSIG RMK BKN062"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "LTAC", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 1, "dewp_c": -3, "speci": false, "raw": "METAR LTAC 101420Z 25009KT 9999 SCT035 BKN100 01/M03 Q1017 NOSIG"}
+{"ts_utc": "2026-12-10T14:25:25Z", "station": "LTFM", "obs_utc": "2026-12-10T14:20:00Z", "temp_c": 9, "dewp_c": 5, "speci": false, "raw": "METAR LTFM 101420Z 21012KT 9999 FEW035 BKN100 09/05 Q1014 NOSIG"}
