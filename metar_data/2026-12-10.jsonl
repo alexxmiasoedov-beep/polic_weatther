@@ -1566,3 +1566,7 @@
 {"ts_utc": "2026-12-10T23:38:18Z", "station": "ZBAA", "obs_utc": "2026-12-10T23:30:00Z", "temp_c": -11, "dewp_c": -13, "speci": false, "raw": "METAR ZBAA 102330Z 05001MPS 8000 NSC M11/M13 Q1035 NOSIG"}
 {"ts_utc": "2026-12-10T23:38:18Z", "station": "ZSPD", "obs_utc": "2026-12-10T23:30:00Z", "temp_c": 7, "dewp_c": 2, "speci": false, "raw": "METAR ZSPD 102330Z 31003MPS CAVOK 07/02 Q1029 NOSIG"}
 {"ts_utc": "2026-12-10T23:38:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:32:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102332Z 10013KT 070V130 4900 2000W SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
+{"ts_utc": "2026-12-10T23:48:18Z", "station": "RJTT", "obs_utc": "2026-12-10T23:30:00Z", "temp_c": 10, "dewp_c": 7, "speci": false, "raw": "METAR RJTT 102330Z 36008KT 9999 FEW010 BKN022 10/07 Q1017 NOSIG"}
+{"ts_utc": "2026-12-10T23:48:18Z", "station": "WMKK", "obs_utc": "2026-12-10T23:30:00Z", "temp_c": 26, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 102330Z VRB02KT 8000 FEW010 FEW017CB 26/25 Q1009 NOSIG"}
+{"ts_utc": "2026-12-10T23:48:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:39:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102339Z 10011KT 070V130 6000 2000S +SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
+{"ts_utc": "2026-12-10T23:48:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:42:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102342Z 11010KT 4300 +SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
