@@ -1213,3 +1213,5 @@
 {"ts_utc": "2026-12-11T18:11:55Z", "station": "ZHHH", "obs_utc": "2026-12-11T18:00:00Z", "temp_c": 7, "dewp_c": 2, "speci": false, "raw": "METAR ZHHH 111800Z 04003MPS 7000 BKN040 07/02 Q1029 NOSIG"}
 {"ts_utc": "2026-12-11T18:11:55Z", "station": "ZSPD", "obs_utc": "2026-12-11T18:00:00Z", "temp_c": 11, "dewp_c": 5, "speci": false, "raw": "METAR ZSPD 111800Z 36006MPS 9999 BKN040 11/05 Q1032 NOSIG"}
 {"ts_utc": "2026-12-11T18:11:55Z", "station": "ZUCK", "obs_utc": "2026-12-11T18:00:00Z", "temp_c": 10, "dewp_c": 9, "speci": false, "raw": "METAR ZUCK 111800Z 09002MPS 9000 -RA FEW010 SCT016 OVC026 10/09 Q1020 NOSIG"}
+{"ts_utc": "2026-12-11T18:21:55Z", "station": "EFHK", "obs_utc": "2026-12-11T18:20:00Z", "temp_c": -3, "dewp_c": -4, "speci": false, "raw": "METAR EFHK 111820Z 04012KT 9999 -SN DRSN BKN007 BKN027 M03/M04 Q1000 NOSIG"}
+{"ts_utc": "2026-12-11T18:21:55Z", "station": "LLBG", "obs_utc": "2026-12-11T18:20:00Z", "temp_c": 12, "dewp_c": 9, "speci": false, "raw": "METAR LLBG 111820Z 12004KT CAVOK 12/09 Q1021 NOSIG"}
