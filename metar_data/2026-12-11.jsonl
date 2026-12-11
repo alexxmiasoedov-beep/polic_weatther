@@ -816,3 +816,6 @@
 {"ts_utc": "2026-12-11T12:08:44Z", "station": "ZHHH", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 8, "dewp_c": 2, "speci": false, "raw": "METAR ZHHH 111200Z 03004MPS 8000 NSC 08/02 Q1029 NOSIG"}
 {"ts_utc": "2026-12-11T12:08:44Z", "station": "ZSPD", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 10, "dewp_c": 4, "speci": false, "raw": "METAR ZSPD 111200Z 36007MPS 9999 BKN040 10/04 Q1032 NOSIG"}
 {"ts_utc": "2026-12-11T12:08:44Z", "station": "ZUCK", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 12, "dewp_c": 8, "speci": false, "raw": "METAR ZUCK 111200Z 03005MPS 9999 FEW050 12/08 Q1019 NOSIG"}
+{"ts_utc": "2026-12-11T12:18:41Z", "station": "KBKF", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 3.8, "dewp_c": -6.4, "speci": false, "raw": "METAR KBKF 111158Z 21010KT 10SM SCT220 04/M06 A2985 RMK AO2A SLP090 WND DATA ESTMD ALSTG/SLP ESTMD T00381064 10044 20024 56015"}
+{"ts_utc": "2026-12-11T12:18:41Z", "station": "RCSS", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 20, "dewp_c": 17, "speci": false, "raw": "METAR RCSS 111200Z 10016KT 9999 FEW012 BKN120 BKN200 20/17 Q1022 WS R10 NOSIG RMK A3020"}
+{"ts_utc": "2026-12-11T12:18:41Z", "station": "RPLL", "obs_utc": "2026-12-11T12:00:00Z", "temp_c": 29, "dewp_c": 22, "speci": false, "raw": "METAR RPLL 111200Z 10003KT 070V140 9999 FEW025 29/22 Q1015 NOSIG RMK A2997"}
