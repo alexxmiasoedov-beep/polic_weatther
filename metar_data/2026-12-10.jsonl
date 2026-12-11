@@ -1571,3 +1571,5 @@
 {"ts_utc": "2026-12-10T23:48:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:39:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102339Z 10011KT 070V130 6000 2000S +SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
 {"ts_utc": "2026-12-10T23:48:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:42:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102342Z 11010KT 4300 +SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
 {"ts_utc": "2026-12-10T23:58:18Z", "station": "VHHH", "obs_utc": "2026-12-10T23:46:00Z", "temp_c": 17, "dewp_c": 16, "speci": true, "raw": "SPECI VHHH 102346Z 12010KT 2600 +SHRA FEW006 SCT015 17/16 Q1019 TEMPO 3000 SHRA FEW008CB SCT015"}
+{"ts_utc": "2026-12-11T00:08:18Z", "station": "FACT", "obs_utc": "2026-12-10T23:54:00Z", "temp_c": 18, "dewp_c": 16, "speci": true, "raw": "SPECI FACT 102354Z 33017KT 9999 SCT012 18/16 Q1009 NOSIG"}
+{"ts_utc": "2026-12-11T00:08:18Z", "station": "RCSS", "obs_utc": "2026-12-10T23:58:00Z", "temp_c": 18, "dewp_c": 17, "speci": true, "raw": "SPECI RCSS 102358Z 11010KT 4800 -RA FEW004 SCT014 BKN018 18/17 Q1023 NOSIG RMK A3022"}
