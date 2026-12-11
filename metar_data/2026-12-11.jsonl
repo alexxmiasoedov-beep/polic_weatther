@@ -944,3 +944,6 @@
 {"ts_utc": "2026-12-11T14:08:41Z", "station": "ZHHH", "obs_utc": "2026-12-11T14:00:00Z", "temp_c": 8, "dewp_c": 2, "speci": false, "raw": "METAR ZHHH 111400Z 04005MPS 8000 NSC 08/02 Q1030 NOSIG"}
 {"ts_utc": "2026-12-11T14:08:41Z", "station": "ZSPD", "obs_utc": "2026-12-11T14:00:00Z", "temp_c": 10, "dewp_c": 4, "speci": false, "raw": "METAR ZSPD 111400Z 02006MPS CAVOK 10/04 Q1032 NOSIG"}
 {"ts_utc": "2026-12-11T14:08:41Z", "station": "ZUCK", "obs_utc": "2026-12-11T14:00:00Z", "temp_c": 11, "dewp_c": 9, "speci": false, "raw": "METAR ZUCK 111400Z 03006MPS 8000 -RA SCT023 SCT043 11/09 Q1020 NOSIG"}
+{"ts_utc": "2026-12-11T14:18:41Z", "station": "KBKF", "obs_utc": "2026-12-11T14:00:00Z", "temp_c": 2.8, "dewp_c": -6.1, "speci": false, "raw": "METAR KBKF 111358Z 18013KT 10SM FEW200 03/M06 A3018 RMK AO2A SLP223 T00281061"}
+{"ts_utc": "2026-12-11T14:18:41Z", "station": "RCSS", "obs_utc": "2026-12-11T14:00:00Z", "temp_c": 20, "dewp_c": 18, "speci": false, "raw": "METAR RCSS 111400Z 10017KT 9999 FEW010 SCT040 BKN120 20/18 Q1021 NOSIG RMK A3016"}
+{"ts_utc": "2026-12-11T14:18:41Z", "station": "RCSS", "obs_utc": "2026-12-11T14:12:00Z", "temp_c": 20, "dewp_c": 18, "speci": true, "raw": "SPECI RCSS 111412Z 02010KT 320V090 9999 FEW010 SCT040 BKN120 20/18 Q1023 NOSIG RMK A3022"}
