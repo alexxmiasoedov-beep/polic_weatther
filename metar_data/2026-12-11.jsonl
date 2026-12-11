@@ -68,3 +68,5 @@
 {"ts_utc": "2026-12-11T00:42:09Z", "station": "WMKK", "obs_utc": "2026-12-11T00:30:00Z", "temp_c": 28, "dewp_c": 25, "speci": false, "raw": "METAR WMKK 110030Z VRB02KT 9999 FEW017CB 28/25 Q1009 NOSIG"}
 {"ts_utc": "2026-12-11T00:42:09Z", "station": "ZBAA", "obs_utc": "2026-12-11T00:30:00Z", "temp_c": -10, "dewp_c": -12, "speci": false, "raw": "METAR ZBAA 110030Z VRB01MPS CAVOK M10/M12 Q1036 NOSIG"}
 {"ts_utc": "2026-12-11T00:42:09Z", "station": "ZSPD", "obs_utc": "2026-12-11T00:30:00Z", "temp_c": 7, "dewp_c": 3, "speci": false, "raw": "METAR ZSPD 110030Z 30004MPS CAVOK 07/03 Q1030 NOSIG"}
+{"ts_utc": "2026-12-11T00:52:10Z", "station": "EFHK", "obs_utc": "2026-12-11T01:00:00Z", "temp_c": -1, "dewp_c": -3, "speci": false, "raw": "METAR EFHK 110050Z 10013KT 4500 -SN DRSN OVC013 M01/M03 Q0991 TEMPO 2000 SN DRSN"}
+{"ts_utc": "2026-12-11T00:52:10Z", "station": "LLBG", "obs_utc": "2026-12-11T01:00:00Z", "temp_c": 11, "dewp_c": 8, "speci": false, "raw": "METAR LLBG 110050Z VRB02KT CAVOK 11/08 Q1022 NOSIG"}
