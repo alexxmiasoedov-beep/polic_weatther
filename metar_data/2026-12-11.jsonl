@@ -903,3 +903,4 @@
 {"ts_utc": "2026-12-11T13:38:41Z", "station": "ZBAA", "obs_utc": "2026-12-11T13:30:00Z", "temp_c": -4, "dewp_c": -9, "speci": false, "raw": "METAR ZBAA 111330Z 06001MPS 9999 BKN033 M04/M09 Q1037 NOSIG"}
 {"ts_utc": "2026-12-11T13:38:41Z", "station": "ZSPD", "obs_utc": "2026-12-11T13:30:00Z", "temp_c": 10, "dewp_c": 4, "speci": false, "raw": "METAR ZSPD 111330Z 02006MPS CAVOK 10/04 Q1032 NOSIG"}
 {"ts_utc": "2026-12-11T13:38:41Z", "station": "CYYZ", "obs_utc": "2026-12-11T13:33:00Z", "temp_c": 4, "dewp_c": 1, "speci": true, "raw": "SPECI CYYZ 111333Z 30006KT 4SM -RA BR BKN050 OVC080 04/01 A2969 RMK SC7AC1 SLP062"}
+{"ts_utc": "2026-12-11T13:48:41Z", "station": "RCSS", "obs_utc": "2026-12-11T13:30:00Z", "temp_c": 20, "dewp_c": 18, "speci": false, "raw": "METAR RCSS 111330Z 10014KT 9999 FEW012 SCT040 BKN120 20/18 Q1022 WS R10 NOSIG RMK A3019"}
