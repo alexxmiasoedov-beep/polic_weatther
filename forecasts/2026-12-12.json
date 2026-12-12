@@ -1,0 +1,56 @@
+{
+ "picks": {
+  "singapore": {
+   "bucket": "33°C",
+   "prob_pct": 58.0,
+   "last": 58.0,
+   "bid": 48.0,
+   "ask": 55.0,
+   "consensus": 32.3,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "Пилот. Лидер PM 33 @58, 32 @35, 34 @15. Консенсус 32.3 ниже лидера. Берём лидера; риск 32.",
+   "ts_utc": "2026-12-12T01:07:31Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "tel-aviv": {
+   "bucket": "21°C",
+   "prob_pct": 48.0,
+   "last": 48.0,
+   "bid": 46.0,
+   "ask": 48.0,
+   "consensus": 18.2,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "Пилот. Лидер 21 @48, 20 @37. Консенсус 18.2 — калибровка TLV занижает третий день, рынок на 3° выше моделей. Берём лидера; риск 20.",
+   "ts_utc": "2026-12-12T01:07:31Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  },
+  "kuala-lumpur": {
+   "bucket": "34°C",
+   "prob_pct": 49.0,
+   "last": 49.0,
+   "bid": 42.0,
+   "ask": 51.0,
+   "consensus": 31.5,
+   "fact": null,
+   "kalshi": null,
+   "cut": "04:07 Минск",
+   "bet": null,
+   "note": "Пилот. Лидер 34 @49, 33 @40. Консенсус 31.5 (модели по KUL холодные). Берём лидера; риск 33.",
+   "ts_utc": "2026-12-12T01:07:31Z",
+   "winner": null,
+   "hit": null,
+   "pnl_pick": null
+  }
+ },
+ "top10": {}
+}
